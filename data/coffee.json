@@ -1,0 +1,3933 @@
+[
+  {
+    "name": "A Healing Café - MaRadha Colombo",
+    "address1": "31, St Kilda's Lane, Marine Drive",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112550136",
+    "website": "https://maradha.lk/restaurants/healing-cafe/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/a-healing-cafe-maradha-colombo"
+    ],
+    "icon": "images/a-healing-cafe-maradha-colombo.png",
+    "icon_source": "https://assets.hnb.lk/atdi/docs/pdfs/pdf/seasonal-offers-novdec-2026.pdf#page=27",
+    "location": {
+      "latitude": 6.895769,
+      "longitude": 79.852723,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/a-healing-cafe-maradha-colombo"
+    }
+  },
+  {
+    "name": "A One Cafe",
+    "address1": "Justice Akbar Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112307374",
+    "website": "https://www.facebook.com/255538331727951",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#a-one-cafe"
+    ],
+    "icon": "images/a-one-cafe.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.923841,
+      "longitude": 79.850132,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#a-one-cafe"
+    }
+  },
+  {
+    "name": "Acts9 Matcha Cafe",
+    "address1": "16/5 Mohideen terrace, 16 Ward Pl",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94760602251",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/acts9-matcha-cafe"
+    ],
+    "icon": "images/acts9-matcha-cafe.png",
+    "icon_source": "https://www.instagram.com/acts9matcha/",
+    "location": {
+      "latitude": 6.916416,
+      "longitude": 79.866349,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/acts9-matcha-cafe"
+    }
+  },
+  {
+    "name": "Al Fresco Garden Cafe",
+    "address1": "208 Rev. Muruttettuwe Ananda Nahimi Mawatha",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94714565762",
+    "website": "https://instagram.com/al.fresco_sl",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#al-fresco-garden-cafe",
+      "https://worldcafemap.com/en/sri-lanka/pita-kotte/al-fresco-garden-cafe"
+    ],
+    "icon": "images/al-fresco-garden-cafe.png",
+    "icon_source": "https://instagram.com/al.fresco_sl",
+    "location": {
+      "latitude": 6.892222,
+      "longitude": 79.869625,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/pita-kotte/al-fresco-garden-cafe"
+    }
+  },
+  {
+    "name": "Artisan Diletto Caffè Colombo 07",
+    "address1": "143 Srimath Anagarika Dharmapala Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94711606989",
+    "website": "https://www.instagram.com/artisandiletto/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/artisan-diletto-caffe-colombo-07"
+    ],
+    "icon": "images/artisan-diletto-caffe-colombo-07.png",
+    "icon_source": "https://www.instagram.com/artisandiletto/",
+    "location": {
+      "latitude": 6.914708,
+      "longitude": 79.859184,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/artisan-diletto-caffe-colombo-07"
+    }
+  },
+  {
+    "name": "Baguette French Bakery & Cafe",
+    "address1": "34 Queen's Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94777302922",
+    "website": "http://baguette.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#baguette-french-bakery-and-cafe",
+      "https://worldcafemap.com/en/sri-lanka/colombo/baguette-french-bakery-and-cafe"
+    ],
+    "icon": "images/baguette-french-bakery-cafe.png",
+    "icon_source": "https://baguette.lk/",
+    "location": {
+      "latitude": 6.898595,
+      "longitude": 79.856252,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/baguette-french-bakery-and-cafe"
+    }
+  },
+  {
+    "name": "Barefoot Garden Café",
+    "address1": "704 Galle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112589305",
+    "website": "https://www.barefootceylon.com/cafe/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#barefoot-garden-cafe",
+      "https://worldcafemap.com/en/sri-lanka/colombo/barefoot-garden-cafe"
+    ],
+    "icon": "images/barefoot-garden-cafe.png",
+    "icon_source": "https://www.ultimatesrilankaguide.com/cafes.html",
+    "location": {
+      "latitude": 6.896596,
+      "longitude": 79.853797,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/barefoot-garden-cafe"
+    }
+  },
+  {
+    "name": "Barista Bambalapitiya",
+    "address1": "Pizza Hut premises, 7/2 Station Road",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94112553169",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.893554,
+      "longitude": 79.85491,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/k6NqggWZQUSWzTw66"
+    }
+  },
+  {
+    "name": "Barista Baseline",
+    "address1": "224 Elvitigala Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94112669648",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.903859,
+      "longitude": 79.877105,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/MR6AqYqrXjZYh9Q7A"
+    }
+  },
+  {
+    "name": "Barista Castle Street",
+    "address1": "151/3 Castle St",
+    "address2": "Colombo 08",
+    "postcode": "00800",
+    "phone-number": "+94112665993",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.911125,
+      "longitude": 79.884523,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/ojSY4CjnWfwXQowm9"
+    }
+  },
+  {
+    "name": "Barista Cool Planet Narahenpita",
+    "address1": "Cool Planet, 193 Kirula Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94112502774",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.893068,
+      "longitude": 79.87454,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/ZFbHmkoCd9gpuu4R8"
+    }
+  },
+  {
+    "name": "Barista Double XL",
+    "address1": "Double XL, 108 Reid Avenue",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112137668",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.89767,
+      "longitude": 79.859529,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/Z9qk1JXWSNNXo4v77"
+    }
+  },
+  {
+    "name": "Barista Horton Place",
+    "address1": "Lanka IOC Fuel filling station, 75 Alexandra Pl",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112196377",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.911158,
+      "longitude": 79.865055,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/g42Wt3YepYfNr1vq5"
+    }
+  },
+  {
+    "name": "Barista Independence Arcade",
+    "address1": "CT/GF/3A, Arcade Independence Square",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94113518966",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.904162,
+      "longitude": 79.867576,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/2BKqoKftz9b5ZBDW7"
+    }
+  },
+  {
+    "name": "Barista Kollupitiya",
+    "address1": "No. 213 Galle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112271786",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.91217,
+      "longitude": 79.849566,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/2kFSt3NDcEMykPtP7"
+    }
+  },
+  {
+    "name": "Barista Lady J",
+    "address1": "Lady J, 993 Maradana Road",
+    "address2": "Colombo 10",
+    "postcode": "01000",
+    "phone-number": "+94112665657",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.920383,
+      "longitude": 79.872764,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/kAfcxn2ZtMoX3BcZ7"
+    }
+  },
+  {
+    "name": "Barista MOB",
+    "address1": "28, Vajira Road, R. A. De Mel Mawatha",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94112507467",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.890582,
+      "longitude": 79.858819,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/ajXxVDq7tYv2qLur8"
+    }
+  },
+  {
+    "name": "Barista Narahenpita",
+    "address1": "570/1 Elvitigala Mawatha",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94112502662",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.890506,
+      "longitude": 79.876825,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/XBmmEUHCYWa6uJGi9"
+    }
+  },
+  {
+    "name": "Barista Nawam Mawatha",
+    "address1": "48, IBM Building, Nawam Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112121886",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.918496,
+      "longitude": 79.850479,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/fDT2NEqngb9ao7gu8"
+    }
+  },
+  {
+    "name": "Barista Orion City",
+    "address1": "752 Dr Danister De Silva Mawatha",
+    "address2": "Colombo 09",
+    "postcode": "00900",
+    "phone-number": "+94112673899",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.940411,
+      "longitude": 79.878541,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/fhYwjwQz9vkaU6XF7"
+    }
+  },
+  {
+    "name": "Barista Perahera Mawatha",
+    "address1": "181, Sir James Peiris Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112121090",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.915129,
+      "longitude": 79.856162,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/5TEr6pYtUX1cCaKq5"
+    }
+  },
+  {
+    "name": "Barista Staple Street Lakarcade",
+    "address1": "33 Staple St",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112314007",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.919955,
+      "longitude": 79.85581,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/CNAvosDbj7pJPpL1A"
+    }
+  },
+  {
+    "name": "Barista Thotalanga",
+    "address1": "757 Sirimavo Bandaranaike Mawatha",
+    "address2": "Colombo 14",
+    "postcode": "01400",
+    "phone-number": "+94112304989",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.954801,
+      "longitude": 79.87492,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/t3rGt6JyJFvhjBgF7"
+    }
+  },
+  {
+    "name": "Barista Thummulla – Laksala",
+    "address1": "Laksala Building, 7 Reid Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112553187",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.898265,
+      "longitude": 79.860604,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/SxyeoXiBCEQcCUuu7"
+    }
+  },
+  {
+    "name": "Barista Trillium",
+    "address1": "Trillium Hotel Colombo, 210 Torrington Avenue",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112501971",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.895865,
+      "longitude": 79.869462,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/ivHAcHE8tVxwVnf37"
+    }
+  },
+  {
+    "name": "Barista Wellawatte",
+    "address1": "No 519 Galle Rd",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94112360806",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.866884,
+      "longitude": 79.862907,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/L7K5b3BFwVLQtVnD8"
+    }
+  },
+  {
+    "name": "Barista World Trade Center",
+    "address1": "Level 3, World Trade Centre",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94112332163",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.932858,
+      "longitude": 79.843616,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/jhpChqbu2PnpPDft9"
+    }
+  },
+  {
+    "name": "Barista WSO2",
+    "address1": "105 Bauddhaloka Road",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94112370752",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.896163,
+      "longitude": 79.856572,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/QMHGphKysaUQXGdcA"
+    }
+  },
+  {
+    "name": "Beru Café",
+    "address1": "29 Thimbirigasyaya Pl",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": null,
+    "website": "https://www.instagram.com/berucafe.lk/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/beru-cafe"
+    ],
+    "icon": "images/beru-cafe.png",
+    "icon_source": "https://www.instagram.com/berucafe.lk/",
+    "location": {
+      "latitude": 6.897404,
+      "longitude": 79.874681,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/rsAXUx47serM61Gy7"
+    }
+  },
+  {
+    "name": "Bitcoin Cafe by Wheelys",
+    "address1": "261 R. A. De Mel Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94779942980",
+    "website": "https://www.facebook.com/104932355877529",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#bitcoin-cafe-by-wheelys",
+      "https://worldcafemap.com/en/sri-lanka/colombo/bitcoin-cafe-by-wheelys"
+    ],
+    "icon": "images/bitcoin-cafe-by-wheelys.png",
+    "icon_source": "https://www.facebook.com/104932355877529",
+    "location": {
+      "latitude": 6.909523,
+      "longitude": 79.852474,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/bitcoin-cafe-by-wheelys"
+    }
+  },
+  {
+    "name": "Black Cat Café",
+    "address1": "11 Wijerama Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112675111",
+    "website": "https://www.blackcatcolombo.com/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#black-cat",
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/black-cat"
+    ],
+    "icon": "images/black-cat-cafe.png",
+    "icon_source": "https://www.blackcatcolombo.com/",
+    "location": {
+      "latitude": 6.915408,
+      "longitude": 79.869529,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/black-cat"
+    }
+  },
+  {
+    "name": "Blue Spoon café",
+    "address1": "90A Jawatta Rd",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94773164000",
+    "website": "http://instagram.com/bluespoonlk",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#blue-spoon-cafe",
+      "https://worldcafemap.com/en/sri-lanka/pita-kotte/blue-spoon-cafe"
+    ],
+    "icon": "images/blue-spoon-cafe.png",
+    "icon_source": "https://instagram.com/bluespoonlk",
+    "location": {
+      "latitude": 6.892882,
+      "longitude": 79.866854,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/pita-kotte/blue-spoon-cafe"
+    }
+  },
+  {
+    "name": "Brew 1867 by Dilmah – Flower Road",
+    "address1": "57/1 Sir Ernest de Silva Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112693010",
+    "website": "https://www.brew1867.com/",
+    "chain_name": "Brew 1867 by Dilmah",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#brew-1867-by-dilmah",
+      "https://worldcafemap.com/en/sri-lanka/colombo/brew-1867-by-dilmah-flower-road",
+      "https://www.brew1867.com/contact-details.html"
+    ],
+    "icon": "images/brew-1867-by-dilmah.png",
+    "icon_source": "https://www.brew1867.com/",
+    "location": {
+      "latitude": 6.907233,
+      "longitude": 79.858478,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/brew-1867-by-dilmah-flower-road"
+    }
+  },
+  {
+    "name": "Brew 1867 by Dilmah – Hatch",
+    "address1": "Hatch, 14 Sir Baron Jayatilaka Mawatha",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94112083163",
+    "website": "https://www.brew1867.com/",
+    "chain_name": "Brew 1867 by Dilmah",
+    "sources": [
+      "https://www.brew1867.com/contact-details.html"
+    ],
+    "icon": "images/brew-1867-by-dilmah.png",
+    "icon_source": "https://www.brew1867.com/",
+    "location": {
+      "latitude": 6.936176,
+      "longitude": 79.844065,
+      "precision": "building",
+      "source": "https://www.google.com/maps?cid=16416012525600346463"
+    }
+  },
+  {
+    "name": "Brew 1867 by Dilmah – Nawam Mawatha",
+    "address1": "Forbes & Walker Building, 38/46 Nawam Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94117445990",
+    "website": "https://www.brew1867.com/",
+    "chain_name": "Brew 1867 by Dilmah",
+    "sources": [
+      "https://www.brew1867.com/contact-details.html"
+    ],
+    "icon": "images/brew-1867-by-dilmah.png",
+    "icon_source": "https://www.brew1867.com/",
+    "location": {
+      "latitude": 6.919102,
+      "longitude": 79.850142,
+      "precision": "shop",
+      "source": "https://lk.near-place.com/brew-1867-by-dilmah-nawam-mawatha-forbes-walker-building-colombo"
+    }
+  },
+  {
+    "name": "Brew 1867 by Dilmah – World Trade Center",
+    "address1": "L03/WB/01, Level 3, West Block, World Trade Center",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94117021406",
+    "website": "https://www.brew1867.com/",
+    "chain_name": "Brew 1867 by Dilmah",
+    "sources": [
+      "https://www.brew1867.com/contact-details.html"
+    ],
+    "icon": "images/brew-1867-by-dilmah.png",
+    "icon_source": "https://www.brew1867.com/",
+    "location": {
+      "latitude": 6.932858,
+      "longitude": 79.843616,
+      "precision": "building",
+      "source": "https://maps.app.goo.gl/jhpChqbu2PnpPDft9"
+    }
+  },
+  {
+    "name": "Brew Bar",
+    "address1": "115 Rosmead Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112686883",
+    "website": "https://facebook.com/brewbarcolombo/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#brew-bar"
+    ],
+    "icon": "images/brew-bar.png",
+    "icon_source": "https://facebook.com/brewbarcolombo/",
+    "location": {
+      "latitude": 6.914278,
+      "longitude": 79.873871,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#brew-bar"
+    }
+  },
+  {
+    "name": "Brew Lounge by Zoe",
+    "address1": "6 Joseph Lane",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94779387130",
+    "website": "https://www.facebook.com/1075886795602800",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#brew-lounge-by-zoe"
+    ],
+    "icon": "images/brew-lounge-by-zoe.png",
+    "icon_source": "https://www.facebook.com/1075886795602800",
+    "location": {
+      "latitude": 6.892793,
+      "longitude": 79.856206,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#brew-lounge-by-zoe"
+    }
+  },
+  {
+    "name": "Brown Sugar",
+    "address1": "26 Col. T. G. Jayawardena Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94768178101",
+    "website": "https://www.instagram.com/brownsugarlk/",
+    "chain_name": "Brown Sugar",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#brown-sugar",
+      "https://worldcafemap.com/en/sri-lanka/colombo/brown-sugar",
+      "https://www.tripadvisor.com.au/Restaurant_Review-g293962-d26639388-Reviews-Brown_Sugar-Colombo_Western_Province.html",
+      "https://ceylonxo.lk/dining/colombo/cafe/daily-dough-by-brown-sugar"
+    ],
+    "icon": "images/brown-sugar.png",
+    "icon_source": "https://ceylonpages.lk/place/brown-sugar-colombo/",
+    "location": {
+      "latitude": 6.885978,
+      "longitude": 79.868174,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/SxZ8yC7d32zpadeSA"
+    }
+  },
+  {
+    "name": "Butter Boutique – Park Street Mews",
+    "address1": "48 Park Street",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112690028",
+    "website": "https://www.instagram.com/butter_boutique/",
+    "chain_name": "Butter Boutique",
+    "sources": [
+      "https://parkstreetmews.com/"
+    ],
+    "icon": "images/butter-boutique.png",
+    "icon_source": "https://www.instagram.com/butter_boutique/",
+    "location": {
+      "latitude": 6.916747,
+      "longitude": 79.858959,
+      "precision": "building",
+      "source": "https://big-map.net/place/map/51121"
+    }
+  },
+  {
+    "name": "Butter Boutique Café",
+    "address1": "70 Rosmead Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112690028",
+    "website": "https://www.instagram.com/butter_boutique/",
+    "chain_name": "Butter Boutique",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/bakery/butter-boutique-cafe",
+      "https://www.life.lk/article/cakes/Butter-Boutique/80/17408"
+    ],
+    "icon": "images/butter-boutique.png",
+    "icon_source": "https://www.instagram.com/butter_boutique/",
+    "location": {
+      "latitude": 6.914498,
+      "longitude": 79.870058,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/DqqJyvDvGFxA3Jdq9"
+    }
+  },
+  {
+    "name": "Cafe 1959 by Raux Brothers",
+    "address1": "746 Galle Rd",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94112590520",
+    "website": "https://www.instagram.com/cafe.1959/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-1959",
+      "https://worldcafemap.com/en/sri-lanka/colombo/cafe-1959-by-raux-brothers"
+    ],
+    "icon": "images/cafe-1959-by-raux-brothers.png",
+    "icon_source": "https://www.instagram.com/cafe.1959/",
+    "location": {
+      "latitude": 6.895131,
+      "longitude": 79.854839,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/cafe-1959-by-raux-brothers"
+    }
+  },
+  {
+    "name": "Café 413",
+    "address1": "413 Havelock Rd",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94716801858",
+    "website": "https://www.instagram.com/cafe.no.413/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/cafe-413"
+    ],
+    "icon": "images/cafe-413.png",
+    "icon_source": "https://www.instagram.com/cafe.no.413/",
+    "location": {
+      "latitude": 6.879619,
+      "longitude": 79.869598,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/7PwmQJkupZyk2qGd8"
+    }
+  },
+  {
+    "name": "Café 64 at Radisson Blu Galadari",
+    "address1": "Radisson Blu Hotel, 64 Lotus Road",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": null,
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-galadari-colombo/dining/cafe-64",
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-galadari-colombo/dining/cafe-64"
+    ],
+    "icon": "images/cafe-64-at-radisson-blu-galadari.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.93172,
+      "longitude": 79.843111,
+      "precision": "building",
+      "source": "https://www.google.com/maps?cid=4457057171078559869"
+    }
+  },
+  {
+    "name": "Cafe Brewtique",
+    "address1": "69/2 Havelock Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94777596071",
+    "website": "https://www.facebook.com/628754003652589",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-brewtique",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g293962-d33973988-Reviews-Cafe_Brewtique-Colombo_Western_Province.html"
+    ],
+    "icon": "images/cafe-brewtique.png",
+    "icon_source": "https://www.facebook.com/628754003652589",
+    "location": {
+      "latitude": 6.891146,
+      "longitude": 79.863497,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#cafe-brewtique"
+    }
+  },
+  {
+    "name": "Cafe Kai",
+    "address1": "Hilton Colombo, 2 Sir Chittampalam A. Gardiner Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112492492",
+    "website": "https://www.hilton.com/en/hotels/colhitw-hilton-colombo/dining/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/cafe-kai",
+      "https://www.hilton.com/en/hotels/colhitw-hilton-colombo/dining/"
+    ],
+    "icon": "images/cafe-kai.png",
+    "icon_source": "https://ceylonpages.lk/place/cafe-kai/",
+    "location": {
+      "latitude": 6.932552,
+      "longitude": 79.845174,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/cafe-kai"
+    }
+  },
+  {
+    "name": "Cafe Kinross",
+    "address1": "6 Kinross Ave",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94771618527",
+    "website": "https://www.facebook.com/107006685642601",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-kinross",
+      "https://worldcafemap.com/en/sri-lanka/dehiwala-mount-lavinia/cafe-kinross"
+    ],
+    "icon": "images/cafe-kinross.png",
+    "icon_source": "https://www.facebook.com/107006685642601",
+    "location": {
+      "latitude": 6.880961,
+      "longitude": 79.858818,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/dehiwala-mount-lavinia/cafe-kinross"
+    }
+  },
+  {
+    "name": "Cafe Kumbuk",
+    "address1": "3/1 Thambiah Avenue, Independence Ave",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112685310",
+    "website": "https://www.cafekumbuk.com/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-kumbuk",
+      "https://worldcafemap.com/en/sri-lanka/colombo/cafe-kumbuk"
+    ],
+    "icon": "images/cafe-kumbuk.png",
+    "icon_source": "https://ceylonpages.lk/place/cafe-kumbuk/",
+    "location": {
+      "latitude": 6.909004,
+      "longitude": 79.864731,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/cafe-kumbuk"
+    }
+  },
+  {
+    "name": "Cafe LaaLaa",
+    "address1": "60 Boswell place",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": null,
+    "website": null,
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-laalaa",
+      "https://worldcafemap.com/en/sri-lanka/dehiwala-mount-lavinia/cafe-laalaa"
+    ],
+    "icon": "images/cafe-laalaa.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.871027,
+      "longitude": 79.858477,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/dehiwala-mount-lavinia/cafe-laalaa"
+    }
+  },
+  {
+    "name": "Cafe Longdon",
+    "address1": "6 Longden Place",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94773592789",
+    "website": "https://www.facebook.com/101041545651758",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-longdon"
+    ],
+    "icon": "images/cafe-longdon.png",
+    "icon_source": "https://www.facebook.com/101041545651758",
+    "location": {
+      "latitude": 6.897717,
+      "longitude": 79.872832,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#cafe-longdon"
+    }
+  },
+  {
+    "name": "Café Meeples",
+    "address1": "118/2 Dr N. M. Perera Mawatha",
+    "address2": "Colombo 08",
+    "postcode": "00800",
+    "phone-number": null,
+    "website": "https://www.instagram.com/cafe_meeples/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/cafe-meeples"
+    ],
+    "icon": "images/cafe-meeples.png",
+    "icon_source": "https://www.instagram.com/cafe_meeples/",
+    "location": {
+      "latitude": 6.912816,
+      "longitude": 79.882908,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/HwuEKysAZyGVimS76"
+    }
+  },
+  {
+    "name": "Café Mocha by Barista",
+    "address1": "28 Stratford Avenue",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94112055491",
+    "website": "https://barista.lk/",
+    "chain_name": "Barista",
+    "sources": [
+      "https://barista.lk/locations/"
+    ],
+    "icon": "images/barista.png",
+    "icon_source": "https://barista.lk/",
+    "location": {
+      "latitude": 6.877427,
+      "longitude": 79.872985,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/zZurDVT5pFyth36SA"
+    }
+  },
+  {
+    "name": "Café Noir Blanc",
+    "address1": "216 Thimbirigasyaya Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94112555188",
+    "website": "http://cafenoir.lk/",
+    "chain_name": "Café Noir",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-noir-blanc",
+      "https://worldcafemap.com/en/sri-lanka/pita-kotte/cafe-noir-blanc"
+    ],
+    "icon": "images/cafe-noir.png",
+    "icon_source": "https://ceylonpages.lk/place/cafe-noir-blanc/",
+    "location": {
+      "latitude": 6.892364,
+      "longitude": 79.869833,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/pita-kotte/cafe-noir-blanc"
+    }
+  },
+  {
+    "name": "Café Noir Kollupitiya",
+    "address1": "23 Alfred House Gardens",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94114614010",
+    "website": null,
+    "chain_name": "Café Noir",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/cafe-noir-kollupitiya"
+    ],
+    "icon": "images/cafe-noir.png",
+    "icon_source": "https://ceylonpages.lk/place/cafe-noir-blanc/",
+    "location": {
+      "latitude": 6.899454,
+      "longitude": 79.855317,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/cafe-noir-kollupitiya"
+    }
+  },
+  {
+    "name": "Cafe on the 5th",
+    "address1": "108 5th Lane",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94114935684",
+    "website": "https://www.facebook.com/665174220270019",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-on-the-5th",
+      "https://worldcafemap.com/en/sri-lanka/colombo/cafe-on-the-5th",
+      "https://www.colombo.mc.gov.lk/hotels.php"
+    ],
+    "icon": "images/cafe-on-the-5th.png",
+    "icon_source": "https://www.facebook.com/665174220270019",
+    "location": {
+      "latitude": 6.905338,
+      "longitude": 79.857103,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/cafe-on-the-5th"
+    }
+  },
+  {
+    "name": "Cafe Shaze",
+    "address1": "36c Bagatalle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94767766765",
+    "website": "https://www.facebook.com/259333824191507",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cafe-shaze",
+      "https://worldcafemap.com/en/sri-lanka/colombo/cafe-shaze"
+    ],
+    "icon": "images/cafe-shaze.png",
+    "icon_source": "https://www.facebook.com/259333824191507",
+    "location": {
+      "latitude": 6.902436,
+      "longitude": 79.857807,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/cafe-shaze"
+    }
+  },
+  {
+    "name": "Caramel Pumpkin",
+    "address1": "38 Ward Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112677966",
+    "website": "https://www.facebook.com/183770419029099",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#caramel-pumpkin",
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/caramel-pumpkin"
+    ],
+    "icon": "images/caramel-pumpkin.png",
+    "icon_source": "https://www.instagram.com/caramelpumpkin.lk/",
+    "location": {
+      "latitude": 6.916273,
+      "longitude": 79.869019,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/caramel-pumpkin"
+    }
+  },
+  {
+    "name": "Caroma Elite – Floating Market",
+    "address1": "Floating Market, 340/88",
+    "address2": "Colombo 11",
+    "postcode": "01100",
+    "phone-number": "+94768866466",
+    "website": "https://www.facebook.com/107144722272473",
+    "chain_name": "Caroma Elite",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#caroma-elite",
+      "https://worldcafemap.com/en/sri-lanka/colombo/caroma-elite",
+      "https://www.tripadvisor.com/Restaurant_Review-g293962-d25325173-Reviews-Caroma_Elite_Speciality_Coffee-Colombo_Western_Province.html"
+    ],
+    "icon": "images/caroma-elite.png",
+    "icon_source": "https://www.facebook.com/107144722272473",
+    "location": {
+      "latitude": 6.932787,
+      "longitude": 79.854945,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/caroma-elite"
+    }
+  },
+  {
+    "name": "Caroma Elite – Olcott Mawatha",
+    "address1": "30 Olcott Mawatha",
+    "address2": "Colombo",
+    "postcode": null,
+    "phone-number": null,
+    "website": null,
+    "chain_name": "Caroma Elite",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/caroma-elite-specialty-coffee"
+    ],
+    "icon": "images/caroma-elite.png",
+    "icon_source": "https://www.facebook.com/107144722272473",
+    "location": {
+      "latitude": 6.934037,
+      "longitude": 79.848034,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/caroma-elite-specialty-coffee"
+    }
+  },
+  {
+    "name": "Central Café",
+    "address1": "Level 1, Shangri-La Colombo, 1 Galle Face",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": null,
+    "website": "https://www.shangri-la.com/colombo/shangrila/dining/restaurants/central-cafe/",
+    "sources": [
+      "https://www.shangri-la.com/colombo/shangrila/dining/restaurants/central-cafe/"
+    ],
+    "icon": "images/central-cafe.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.928535,
+      "longitude": 79.844436,
+      "precision": "building",
+      "source": "https://www.google.com/maps?cid=9061593890033589270"
+    }
+  },
+  {
+    "name": "Ceylon Kahawa by Roseland",
+    "address1": "07 Rotunda Gardens",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94707330950",
+    "website": "https://www.roseland.lk/ceylon-kahawa",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/ceylon-kahawa-by-roseland",
+      "https://www.roseland.lk/ceylon-kahawa"
+    ],
+    "icon": "images/ceylon-kahawa-by-roseland.png",
+    "icon_source": "https://www.roseland.lk/ceylon-kahawa",
+    "location": {
+      "latitude": 6.916453,
+      "longitude": 79.849309,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/ceylon-kahawa-by-roseland"
+    }
+  },
+  {
+    "name": "Ceylon Stories - Gallery Cafe",
+    "address1": "9/6 A 16th Lane, Marine Drive",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112574554",
+    "website": "https://www.facebook.com/605940473234965",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#ceylon-stories-gallery-cafe",
+      "https://worldcafemap.com/en/sri-lanka/colombo/ceylon-stories-gallery-cafe"
+    ],
+    "icon": "images/ceylon-stories-gallery-cafe.png",
+    "icon_source": "https://www.facebook.com/605940473234965",
+    "location": {
+      "latitude": 6.90683,
+      "longitude": 79.849625,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/ceylon-stories-gallery-cafe"
+    }
+  },
+  {
+    "name": "Chatz",
+    "address1": "121a Sir James Pieris Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94117226888",
+    "website": "https://www.facebook.com/190236387717119",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#chatz"
+    ],
+    "icon": "images/chatz.png",
+    "icon_source": "https://www.facebook.com/190236387717119",
+    "location": {
+      "latitude": 6.919652,
+      "longitude": 79.854461,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#chatz"
+    }
+  },
+  {
+    "name": "Chayhane Turkish Cafe & Bistro",
+    "address1": "No. 12, 27th Lane, Inner Flower Road",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94777671073",
+    "website": "https://www.facebook.com/513863368487063",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#chayhane-turkish-cafe-and-bistro"
+    ],
+    "icon": "images/chayhane-turkish-cafe-bistro.png",
+    "icon_source": "https://www.facebook.com/513863368487063",
+    "location": {
+      "latitude": 6.912933,
+      "longitude": 79.851215,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#chayhane-turkish-cafe-and-bistro"
+    }
+  },
+  {
+    "name": "Cloud Café",
+    "address1": "32 Alfred House Avenue",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94114645333",
+    "website": "https://www.instagram.com/cloudcafe_colombo/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/cloud-cafe"
+    ],
+    "icon": "images/cloud-cafe.png",
+    "icon_source": "https://www.instagram.com/cloudcafe_colombo/",
+    "location": {
+      "latitude": 6.897765,
+      "longitude": 79.856454,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/RWjQrSq12yFusjvv8"
+    }
+  },
+  {
+    "name": "Coco Veranda",
+    "address1": "67 Dr CWW Kannangara Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112662678",
+    "website": "http://www.cocoveranda.co/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#coco-veranda",
+      "https://worldcafemap.com/en/sri-lanka/colombo/coco-veranda"
+    ],
+    "icon": "images/coco-veranda.png",
+    "icon_source": "https://ceylonpages.lk/place/coco-veranda/",
+    "location": {
+      "latitude": 6.91234,
+      "longitude": 79.865,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/coco-veranda"
+    }
+  },
+  {
+    "name": "Coffee & Company",
+    "address1": "37/3 Pedris Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94771225567",
+    "website": "https://www.facebook.com/625666054280169",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#coffee-and-co",
+      "https://worldcafemap.com/en/sri-lanka/colombo/coffee-and-company"
+    ],
+    "icon": "images/coffee-company.png",
+    "icon_source": "https://www.facebook.com/625666054280169",
+    "location": {
+      "latitude": 6.904487,
+      "longitude": 79.857874,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/coffee-and-company"
+    }
+  },
+  {
+    "name": "Coffee Break",
+    "address1": "25/1 Station Road",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94777219191",
+    "website": null,
+    "sources": [
+      "https://ceylonpages.lk/place/coffee-break-colombo/"
+    ],
+    "icon": "images/coffee-break.png",
+    "icon_source": "https://ceylonpages.lk/place/coffee-break-colombo/",
+    "location": {
+      "latitude": 6.893106,
+      "longitude": 79.853435,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=1708170580442621731"
+    }
+  },
+  {
+    "name": "Coffee Connection",
+    "address1": "L2/31, Havelock City Mall, 324-10 Havelock Road",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94773515050",
+    "website": "https://coffeeconnection.lk/",
+    "sources": [
+      "https://ceylonpages.lk/place/coffee-connection/",
+      "https://havelockcitymall.lk/contact-us/"
+    ],
+    "icon": "images/coffee-connection.png",
+    "icon_source": "https://ceylonpages.lk/place/coffee-connection/",
+    "location": {
+      "latitude": 6.88259,
+      "longitude": 79.868,
+      "precision": "building",
+      "source": "https://www.openstreetmap.org/way/1132625007"
+    }
+  },
+  {
+    "name": "Coffee House",
+    "address1": "No. 98 Siridhamma Mawatha",
+    "address2": "Colombo 10",
+    "postcode": "01000",
+    "phone-number": "+94772465858",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/coffee-house"
+    ],
+    "icon": "images/coffee-house.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.925134,
+      "longitude": 79.875084,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/coffee-house"
+    }
+  },
+  {
+    "name": "Coffee Lounge",
+    "address1": "Main Lobby, Colombo Lotus Tower, D. R. Wijewardena Mawatha",
+    "address2": "Colombo 10",
+    "postcode": "01000",
+    "phone-number": null,
+    "website": "https://coffeelounge.lk/",
+    "sources": [
+      "https://coffeelounge.lk/"
+    ],
+    "icon": "images/coffee-lounge.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.92703,
+      "longitude": 79.85828,
+      "precision": "building",
+      "source": "https://en.wikipedia.org/wiki/Lotus_Tower"
+    }
+  },
+  {
+    "name": "Coffee Patrol",
+    "address1": "325 Bauddhaloka Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94701438880",
+    "website": "https://www.coffeepatrol.lk/",
+    "chain_name": "Coffee Patrol",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/pita-kotte/coffee-patrol",
+      "https://www.coffeepatrol.lk/"
+    ],
+    "icon": "images/coffee-patrol.png",
+    "icon_source": "https://www.coffeepatrol.lk/",
+    "location": {
+      "latitude": 6.902048,
+      "longitude": 79.869013,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/pita-kotte/coffee-patrol"
+    }
+  },
+  {
+    "name": "Coffee Spot at The Chocolate House",
+    "address1": "275 Galle Road, Wellawatte",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94777573432",
+    "website": "https://thechocolatehouse.lk/",
+    "chain_name": "The Chocolate House",
+    "sources": [
+      "https://www.globuya.com/LK/Colombo/106969318810786/The-Chocolate-House-Sri-Lanka",
+      "https://thechocolatehouse.lk/store-locations/"
+    ],
+    "icon": "images/the-chocolate-house.png",
+    "icon_source": "https://thechocolatehouse.lk/",
+    "location": {
+      "latitude": 6.873585,
+      "longitude": 79.861656,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=16072442808249567436"
+    }
+  },
+  {
+    "name": "Coffee Stop",
+    "address1": "77 Galle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112497382",
+    "website": "http://www.cinnamonhotels.com/cinnamongrandcolombo/dining/coffee-stop.html",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#coffee-stop",
+      "https://worldcafemap.com/en/sri-lanka/colombo/coffee-stop"
+    ],
+    "icon": "images/coffee-stop.png",
+    "icon_source": "https://ceylonpages.lk/place/coffee-stop/",
+    "location": {
+      "latitude": 6.917889,
+      "longitude": 79.848583,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/coffee-stop"
+    }
+  },
+  {
+    "name": "Colombo Coffee Company – One Galle Face",
+    "address1": "Level 5, One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": null,
+    "website": "https://coffee.lk/",
+    "chain_name": "Colombo Coffee Company",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/colombo-coffee-company",
+      "https://coffee.lk/contact/"
+    ],
+    "icon": "images/colombo-coffee-company.png",
+    "icon_source": "https://coffee.lk/",
+    "location": {
+      "latitude": 6.927075,
+      "longitude": 79.845029,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/colombo-coffee-company"
+    }
+  },
+  {
+    "name": "Colombo Coffee Company – Ward Place",
+    "address1": "38 Ward Pl",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94113022225",
+    "website": "https://coffee.lk/",
+    "chain_name": "Colombo Coffee Company",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/colombo-coffee-company-colombo-store",
+      "https://coffee.lk/contact/"
+    ],
+    "icon": "images/colombo-coffee-company.png",
+    "icon_source": "https://coffee.lk/",
+    "location": {
+      "latitude": 6.916236,
+      "longitude": 79.869106,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/colombo-coffee-company-colombo-store"
+    }
+  },
+  {
+    "name": "Colombo Fort Café",
+    "address1": "Old Dutch Hospital Complex, Echelon Square",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94112434946",
+    "website": "https://www.colombofortcafe.com/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#harposcolombo-fort-cafe",
+      "https://www.colombofortcafe.com/contact-us"
+    ],
+    "icon": "images/colombo-fort-cafe.png",
+    "icon_source": "https://www.colombofortcafe.com/",
+    "location": {
+      "latitude": 6.933668,
+      "longitude": 79.843435,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#harposcolombo-fort-cafe"
+    }
+  },
+  {
+    "name": "Cove Cafe & Lounge",
+    "address1": "34/4 Kirulapone Avenue",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94772298545",
+    "website": "https://www.facebook.com/872619339276209",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#cove-cafe-and-lounge"
+    ],
+    "icon": "images/cove-cafe-lounge.png",
+    "icon_source": "https://www.facebook.com/872619339276209",
+    "location": {
+      "latitude": 6.880954,
+      "longitude": 79.874915,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#cove-cafe-and-lounge"
+    }
+  },
+  {
+    "name": "Crusté & Co. by Finagle",
+    "address1": "66 Kynsey Rd",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94769694647",
+    "website": "https://www.instagram.com/cruste.and.co/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/crust-co-by-finagle"
+    ],
+    "icon": "images/cruste-co-by-finagle.png",
+    "icon_source": "https://www.instagram.com/cruste.and.co/",
+    "location": {
+      "latitude": 6.91619,
+      "longitude": 79.873168,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/xhSDTAzk57ZoBwDx7"
+    }
+  },
+  {
+    "name": "Daily Dough by Brown Sugar",
+    "address1": "27 Park Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94112698472",
+    "website": "https://www.instagram.com/brownsugarlk",
+    "chain_name": "Brown Sugar",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/daily-dough-by-brown-sugar"
+    ],
+    "icon": "images/brown-sugar.png",
+    "icon_source": "https://ceylonpages.lk/place/brown-sugar-colombo/",
+    "location": {
+      "latitude": 6.885978,
+      "longitude": 79.868174,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/SxZ8yC7d32zpadeSA"
+    }
+  },
+  {
+    "name": "Damn Fine Coffee",
+    "address1": "9 Abdul Caffoor Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94117120600",
+    "website": "https://damnfine.co/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#damn-fine-coffee",
+      "https://worldcafemap.com/en/sri-lanka/colombo/damn-fine-coffee"
+    ],
+    "icon": "images/damn-fine-coffee.png",
+    "icon_source": "https://damnfine.co/",
+    "location": {
+      "latitude": 6.90831,
+      "longitude": 79.851195,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/damn-fine-coffee"
+    }
+  },
+  {
+    "name": "Delish Cafe & Restaurant",
+    "address1": "25 Kotahena Street",
+    "address2": "Colombo 13",
+    "postcode": "01300",
+    "phone-number": "+94112441334",
+    "website": null,
+    "sources": [
+      "https://www.kiik.lk/places/cafes-coffee-shops/colombo",
+      "https://restaurantguru.com/Dlish-Colombo"
+    ],
+    "icon": "images/delish-cafe-restaurant.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.948434,
+      "longitude": 79.862316,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=16134349605649023036"
+    }
+  },
+  {
+    "name": "Department of Coffee",
+    "address1": "10A Philip Gunawardena Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94113430808",
+    "website": "https://deptofcoffee.lk/",
+    "chain_name": "Department of Coffee",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#department-of-coffee",
+      "https://worldcafemap.com/en/sri-lanka/colombo/department-of-coffee",
+      "https://deptofcoffee.lk/locations/"
+    ],
+    "icon": "images/department-of-coffee.png",
+    "icon_source": "https://deptofcoffee.lk/",
+    "location": {
+      "latitude": 6.906244,
+      "longitude": 79.863408,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/department-of-coffee"
+    }
+  },
+  {
+    "name": "Divide Coffee & Matcha - Chatham Street",
+    "address1": "Chatham St",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94761181426",
+    "website": "https://www.facebook.com/726469680540571",
+    "chain_name": "Divide Coffee & Matcha",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#divide-speciality-coffee-and-matcha",
+      "https://worldcafemap.com/en/sri-lanka/colombo/divide-coffee-and-matcha-chatham-street"
+    ],
+    "icon": "images/divide-coffee-matcha.png",
+    "icon_source": "https://www.instagram.com/drinkdivide/",
+    "location": {
+      "latitude": 6.934628,
+      "longitude": 79.843433,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/divide-coffee-and-matcha-chatham-street"
+    }
+  },
+  {
+    "name": "Divide Specialty Coffee & Matcha",
+    "address1": "48A Ward Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94761811692",
+    "website": null,
+    "chain_name": "Divide Coffee & Matcha",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#divide-specialty-coffee-and-matcha",
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/divide-specialty-coffee-and-matcha"
+    ],
+    "icon": "images/divide-coffee-matcha.png",
+    "icon_source": "https://www.instagram.com/drinkdivide/",
+    "location": {
+      "latitude": 6.916105,
+      "longitude": 79.869888,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/divide-specialty-coffee-and-matcha"
+    }
+  },
+  {
+    "name": "Diwerse Café",
+    "address1": "18/49 Evergreen Park Rd., Circular B Rd",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94773034300",
+    "website": "https://www.facebook.com/120753431024386",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#diwerse-cafe"
+    ],
+    "icon": "images/diwerse-cafe.png",
+    "icon_source": "https://www.facebook.com/120753431024386",
+    "location": {
+      "latitude": 6.889653,
+      "longitude": 79.871081,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#diwerse-cafe"
+    }
+  },
+  {
+    "name": "E-Cafe",
+    "address1": "120/A Sri Sambuddhathva Jayanthi Mawatha, Thimbirigasyaya",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94112507525",
+    "website": null,
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#e-cafe",
+      "https://worldcafemap.com/en/sri-lanka/pita-kotte/e-cafe"
+    ],
+    "icon": "images/e-cafe.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.892711,
+      "longitude": 79.861955,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/pita-kotte/e-cafe"
+    }
+  },
+  {
+    "name": "Elfndough",
+    "address1": "18/16 Chitra Lane",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94763358107",
+    "website": "https://www.instagram.com/elfndough/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/elfndough"
+    ],
+    "icon": "images/elfndough.png",
+    "icon_source": "https://www.instagram.com/elfndough/",
+    "location": {
+      "latitude": 6.891702,
+      "longitude": 79.870941,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/uYFsEQi6MJo8Myh16"
+    }
+  },
+  {
+    "name": "Fika Deli",
+    "address1": "50A Mutthaiah Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94719496557",
+    "website": "https://www.instagram.com/fika_colombo/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#fika-deli",
+      "https://worldcafemap.com/en/sri-lanka/colombo/fika-deli"
+    ],
+    "icon": "images/fika-deli.png",
+    "icon_source": "https://www.instagram.com/fika_colombo/",
+    "location": {
+      "latitude": 6.918375,
+      "longitude": 79.856339,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/fika-deli"
+    }
+  },
+  {
+    "name": "FiLLi Cafe – One Galle Face",
+    "address1": "One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94772200486",
+    "website": "https://fillicafe.com/lk/stores/colombo/one-galle-face",
+    "chain_name": "FiLLi Cafe",
+    "sources": [
+      "https://fillicafe.com/lk",
+      "https://fillicafe.com/lk/stores/colombo/one-galle-face"
+    ],
+    "icon": "images/filli-cafe.png",
+    "icon_source": "https://fillicafe.com/lk/stores/colombo/one-galle-face",
+    "location": {
+      "latitude": 6.92704,
+      "longitude": 79.845542,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=4004979540183941679"
+    }
+  },
+  {
+    "name": "Frappö",
+    "address1": "119 Maya Avenue",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94112550591",
+    "website": "https://www.instagram.com/frappocoffee/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/frappo"
+    ],
+    "icon": "images/frappo.png",
+    "icon_source": "https://www.instagram.com/frappocoffee/",
+    "location": {
+      "latitude": 6.879854,
+      "longitude": 79.871044,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/jQxaxMAZVryHNK5z8"
+    }
+  },
+  {
+    "name": "Grind",
+    "address1": "Access Towers 2",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94761051064",
+    "website": "https://www.facebook.com/305226666899097",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#grind",
+      "https://worldcafemap.com/en/sri-lanka/colombo/grind"
+    ],
+    "icon": "images/grind.png",
+    "icon_source": "https://www.facebook.com/305226666899097",
+    "location": {
+      "latitude": 6.919697,
+      "longitude": 79.85741,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/grind"
+    }
+  },
+  {
+    "name": "Hazel Café & Cakery",
+    "address1": "20A Laurie’s Place, R. A. De Mel Mawatha",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94742270070",
+    "website": "https://www.instagram.com/hazelcafe_sl",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/hazel-cafe-and-cakery"
+    ],
+    "icon": "images/hazel-cafe-cakery.png",
+    "icon_source": "https://www.instagram.com/hazelcafe_sl",
+    "location": {
+      "latitude": 6.89439,
+      "longitude": 79.857246,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/hazel-cafe-and-cakery"
+    }
+  },
+  {
+    "name": "High Vibes Cafe",
+    "address1": "303 Ward Pl",
+    "address2": "Colombo 08",
+    "postcode": "00800",
+    "phone-number": "+94112694154",
+    "website": "https://www.instagram.com/highvibes.cafe/?hl=en",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/high-vibes-cafe"
+    ],
+    "icon": "images/high-vibes-cafe.png",
+    "icon_source": "https://www.instagram.com/highvibes.cafe/",
+    "location": {
+      "latitude": 6.914839,
+      "longitude": 79.877199,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/high-vibes-cafe"
+    }
+  },
+  {
+    "name": "Ibson's Brew Box",
+    "address1": "The Shoppes at City of Dreams, K03, Level 08, 15 Justice Akbar Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94744135342",
+    "website": "https://ibsonschoicecafe.com/",
+    "chain_name": "Ibson's Choice Cafe",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/ibson-s-brew-box"
+    ],
+    "icon": "images/ibson-s-choice-cafe.png",
+    "icon_source": "https://ibsonschoicecafe.com/",
+    "location": {
+      "latitude": 6.924936,
+      "longitude": 79.847375,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/ibson-s-brew-box"
+    }
+  },
+  {
+    "name": "Ibson's Choice Cafe 2.0",
+    "address1": "57 W A D Ramanayake Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112137749",
+    "website": "https://ibsonschoicecafe.com/",
+    "chain_name": "Ibson's Choice Cafe",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#ibson-s-choice-cafe-2-0",
+      "https://worldcafemap.com/en/sri-lanka/colombo/ibson-s-choice-cafe-2-0",
+      "https://ibsonschoicecafe.com/locations"
+    ],
+    "icon": "images/ibson-s-choice-cafe.png",
+    "icon_source": "https://ibsonschoicecafe.com/",
+    "location": {
+      "latitude": 6.914575,
+      "longitude": 79.857257,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/ibson-s-choice-cafe-2-0"
+    }
+  },
+  {
+    "name": "Island Coffee Company",
+    "address1": "158 Galle Road",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94112583780",
+    "website": "http://www.islandcoffee.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#island-coffee-company"
+    ],
+    "icon": "images/island-coffee-company.png",
+    "icon_source": "https://www.islandcoffee.lk/",
+    "location": {
+      "latitude": 6.889037,
+      "longitude": 79.856797,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#island-coffee-company"
+    }
+  },
+  {
+    "name": "Island Tea Co. & Ceylon Coffee Club – Colombo City Centre",
+    "address1": "Colombo City Centre, 137 Sir James Pieris Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94775095855",
+    "website": "https://islandteaandceyloncoffee.com/",
+    "chain_name": "Island Tea Co. & Ceylon Coffee Club",
+    "sources": [
+      "https://islandteaandceyloncoffee.com/",
+      "https://www.colombocitycentre.lk/store/mr-hawkers/"
+    ],
+    "icon": "images/island-tea-co-ceylon-coffee-club.png",
+    "icon_source": "https://islandteaandceyloncoffee.com/",
+    "location": {
+      "latitude": 6.917433,
+      "longitude": 79.855155,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=9455844938285260336"
+    }
+  },
+  {
+    "name": "Island Tea Co. & Ceylon Coffee Club – Crescat Boulevard",
+    "address1": "Crescat Boulevard, 89 Galle Road",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": null,
+    "website": "https://islandteaandceyloncoffee.com/",
+    "chain_name": "Island Tea Co. & Ceylon Coffee Club",
+    "sources": [
+      "https://islandteaandceyloncoffee.com/"
+    ],
+    "icon": "images/island-tea-co-ceylon-coffee-club.png",
+    "icon_source": "https://islandteaandceyloncoffee.com/",
+    "location": {
+      "latitude": 6.917104,
+      "longitude": 79.848187,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=11551910600525404379"
+    }
+  },
+  {
+    "name": "Island Tea Co. & Ceylon Coffee Club – ODEL Alexandra Place",
+    "address1": "ODEL, 5 Alexandra Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": null,
+    "website": "https://islandteaandceyloncoffee.com/",
+    "chain_name": "Island Tea Co. & Ceylon Coffee Club",
+    "sources": [
+      "https://islandteaandceyloncoffee.com/"
+    ],
+    "icon": "images/island-tea-co-ceylon-coffee-club.png",
+    "icon_source": "https://islandteaandceyloncoffee.com/",
+    "location": {
+      "latitude": 6.916734,
+      "longitude": 79.865219,
+      "precision": "building",
+      "source": "https://www.google.com/maps?cid=5081312335397979290"
+    }
+  },
+  {
+    "name": "Island Tea Co. & Ceylon Coffee Club – One Galle Face",
+    "address1": "One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": null,
+    "website": "https://islandteaandceyloncoffee.com/",
+    "chain_name": "Island Tea Co. & Ceylon Coffee Club",
+    "sources": [
+      "https://islandteaandceyloncoffee.com/"
+    ],
+    "icon": "images/island-tea-co-ceylon-coffee-club.png",
+    "icon_source": "https://islandteaandceyloncoffee.com/",
+    "location": {
+      "latitude": 6.927264,
+      "longitude": 79.844913,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=9266069195184993704"
+    }
+  },
+  {
+    "name": "Island Yaka Roasters",
+    "address1": "328 Galle Road",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94761107078",
+    "website": "https://www.facebook.com/125481929106832",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#island-yaka-roasters"
+    ],
+    "icon": "images/island-yaka-roasters.png",
+    "icon_source": "https://www.facebook.com/125481929106832",
+    "location": {
+      "latitude": 6.90846,
+      "longitude": 79.85044,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#island-yaka-roasters"
+    }
+  },
+  {
+    "name": "Java Lounge Bambalapitiya",
+    "address1": "No.25 & 29 Lauries Rd",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94112552501",
+    "website": "https://javalounge.lk/locations/bambalapitiya",
+    "chain_name": "Java Lounge",
+    "sources": [
+      "https://javalounge.lk/locations/bambalapitiya"
+    ],
+    "icon": "images/java-lounge.png",
+    "icon_source": "https://javalounge.lk/locations/bambalapitiya",
+    "location": {
+      "latitude": 6.895179,
+      "longitude": 79.856963,
+      "precision": "shop",
+      "source": "https://javalounge.lk/locations/bambalapitiya"
+    }
+  },
+  {
+    "name": "Java Lounge Barnes Place",
+    "address1": "76 Barnes Pl",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112695861",
+    "website": "https://javalounge.lk/locations/barnes-place",
+    "chain_name": "Java Lounge",
+    "sources": [
+      "https://javalounge.lk/locations/barnes-place"
+    ],
+    "icon": "images/java-lounge.png",
+    "icon_source": "https://javalounge.lk/locations/bambalapitiya",
+    "location": {
+      "latitude": 6.912785,
+      "longitude": 79.870712,
+      "precision": "shop",
+      "source": "https://javalounge.lk/locations/barnes-place"
+    }
+  },
+  {
+    "name": "Java Lounge Fort",
+    "address1": "7 Hospital Street",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94112333051",
+    "website": "https://javalounge.lk/",
+    "chain_name": "Java Lounge",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/java-lounge",
+      "https://coool.cafe/city/colombo"
+    ],
+    "icon": "images/java-lounge.png",
+    "icon_source": "https://javalounge.lk/locations/bambalapitiya",
+    "location": {
+      "latitude": 6.934088,
+      "longitude": 79.843755,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/java-lounge"
+    }
+  },
+  {
+    "name": "Java Lounge Jawattha",
+    "address1": "135 Jawatta Rd",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94112556633",
+    "website": "https://javalounge.lk/locations/jawattha",
+    "chain_name": "Java Lounge",
+    "sources": [
+      "https://javalounge.lk/locations/jawattha"
+    ],
+    "icon": "images/java-lounge.png",
+    "icon_source": "https://javalounge.lk/locations/bambalapitiya",
+    "location": {
+      "latitude": 6.892159,
+      "longitude": 79.867124,
+      "precision": "shop",
+      "source": "https://javalounge.lk/locations/jawattha"
+    }
+  },
+  {
+    "name": "Java Lounge Wellawatte",
+    "address1": "34 W. A. Silva Mawatha",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94707993474",
+    "website": "https://javalounge.lk/locations/wellawatte",
+    "chain_name": "Java Lounge",
+    "sources": [
+      "https://javalounge.lk/locations/wellawatte"
+    ],
+    "icon": "images/java-lounge.png",
+    "icon_source": "https://javalounge.lk/locations/bambalapitiya",
+    "location": {
+      "latitude": 6.875504,
+      "longitude": 79.861699,
+      "precision": "shop",
+      "source": "https://javalounge.lk/locations/wellawatte"
+    }
+  },
+  {
+    "name": "Kaapi",
+    "address1": "29, Schofield Place, Marine Drive",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": "+94771533443",
+    "website": "https://www.facebook.com/103925448899849",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#kaapi"
+    ],
+    "icon": "images/kaapi.png",
+    "icon_source": "https://www.facebook.com/103925448899849",
+    "location": {
+      "latitude": 6.897556,
+      "longitude": 79.852147,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#kaapi"
+    }
+  },
+  {
+    "name": "Kafenio Colombo",
+    "address1": "32 Hospital St",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94712901901",
+    "website": "https://www.facebook.com/819566731242991",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#kafenio-colombo",
+      "https://worldcafemap.com/en/sri-lanka/colombo/kafenio-colombo"
+    ],
+    "icon": "images/kafenio-colombo.png",
+    "icon_source": "https://www.facebook.com/819566731242991",
+    "location": {
+      "latitude": 6.933805,
+      "longitude": 79.844176,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/kafenio-colombo"
+    }
+  },
+  {
+    "name": "Kaffi – Crescat Boulevard",
+    "address1": "G9, Crescat Boulevard, 89 Galle Road",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94117743062",
+    "website": "https://www.instagram.com/kaffi.colombo/",
+    "chain_name": "Kaffi",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#kaffi-colombo",
+      "https://worldcafemap.com/en/sri-lanka/colombo/kaffi-colombo",
+      "https://ceylonpages.lk/place/kaffi-colombo/"
+    ],
+    "icon": "images/kaffi.png",
+    "icon_source": "https://www.instagram.com/kaffi.colombo/",
+    "location": {
+      "latitude": 6.917191,
+      "longitude": 79.848782,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/kaffi-colombo"
+    }
+  },
+  {
+    "name": "Kaffi Paradise Road",
+    "address1": "138 Galle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94117200505",
+    "website": "https://www.instagram.com/kaffi.colombo/",
+    "chain_name": "Kaffi",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/kaffi-paradise-road"
+    ],
+    "icon": "images/kaffi.png",
+    "icon_source": "https://www.instagram.com/kaffi.colombo/",
+    "location": {
+      "latitude": 6.915449,
+      "longitude": 79.8481,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/kaffi-paradise-road"
+    }
+  },
+  {
+    "name": "KAI Colombo",
+    "address1": "74 Flower Rd",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94762027711",
+    "website": "https://discoverkai.com/",
+    "chain_name": "KAI",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/kai-colombo",
+      "https://discoverkai.com/contact/"
+    ],
+    "icon": "images/kai.png",
+    "icon_source": "https://discoverkai.com/",
+    "location": {
+      "latitude": 6.907059,
+      "longitude": 79.858298,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/z3CBWAYWXp2vGb2u7"
+    }
+  },
+  {
+    "name": "KAI Havelock",
+    "address1": "Cheers Garden, Havelock City, 324 Havelock Terrace",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94762027711",
+    "website": "https://discoverkai.com/properties/kai-havelock/",
+    "chain_name": "KAI",
+    "sources": [
+      "https://discoverkai.com/properties/kai-havelock/"
+    ],
+    "icon": "images/kai.png",
+    "icon_source": "https://discoverkai.com/",
+    "location": {
+      "latitude": 6.882966,
+      "longitude": 79.867528,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=11062571822816258690"
+    }
+  },
+  {
+    "name": "Kapi Kade",
+    "address1": "15 Kotahena St",
+    "address2": "Colombo 13",
+    "postcode": "01300",
+    "phone-number": "+94777047474",
+    "website": "https://www.facebook.com/109592384747015",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#kapi-kade"
+    ],
+    "icon": "images/kapi-kade.png",
+    "icon_source": "https://www.facebook.com/109592384747015",
+    "location": {
+      "latitude": 6.948537,
+      "longitude": 79.860322,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#kapi-kade"
+    }
+  },
+  {
+    "name": "KIKU Colombo",
+    "address1": "Layards Rd",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94772199777",
+    "website": "https://www.instagram.com/kikucolombo/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/kiku-colombo",
+      "https://www.yamu.lk/highlights/matcha-lovers-guide-6-cafes-in-colombo/"
+    ],
+    "icon": "images/kiku-colombo.png",
+    "icon_source": "https://www.instagram.com/kikucolombo/",
+    "location": {
+      "latitude": 6.887058,
+      "longitude": 79.861178,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/QpvnGug6pZf8JMsU7"
+    }
+  },
+  {
+    "name": "Kiri Kōpi – Flower Road",
+    "address1": "76/1 Flower Rd",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94777609718",
+    "website": "https://www.instagram.com/kirikopi.colombo/",
+    "chain_name": "Kiri Kōpi",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/kiri-kopi-colombo",
+      "https://kiri-kopi-website.pages.dev/"
+    ],
+    "icon": "images/kiri-kopi.png",
+    "icon_source": "https://kiri-kopi-website.pages.dev/",
+    "location": {
+      "latitude": 6.906606,
+      "longitude": 79.858471,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/kiri-kopi-colombo"
+    }
+  },
+  {
+    "name": "Kiri Kōpi – Park Street Mews",
+    "address1": "Park Street Mews, 50 Park Street",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": null,
+    "website": "https://www.instagram.com/kirikopi.parkstreet/",
+    "chain_name": "Kiri Kōpi",
+    "sources": [
+      "https://parkstreetmews.com/index.php"
+    ],
+    "icon": "images/kiri-kopi.png",
+    "icon_source": "https://kiri-kopi-website.pages.dev/",
+    "location": {
+      "latitude": 6.916743,
+      "longitude": 79.858985,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=17627351704540060436"
+    }
+  },
+  {
+    "name": "Klassy Cafe",
+    "address1": "Havelock City Mall, 324-10 Havelock Road",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94112081021",
+    "website": "https://www.klassy.lk/",
+    "sources": [
+      "https://havelockcitymall.lk/about-us/",
+      "https://magicpin.com/sri-lanka/Colombo/Colombo-5-Havelock-Town/Other/Klassy-Cafe-Havelock-City-Mall/store/23562a6",
+      "https://havelockcitymall.lk/contact-us/"
+    ],
+    "icon": "images/klassy-cafe.png",
+    "icon_source": "https://www.klassy.lk/",
+    "location": {
+      "latitude": 6.882397,
+      "longitude": 79.867609,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=7210779462889995508"
+    }
+  },
+  {
+    "name": "Koffee Kulture",
+    "address1": "51c Dr CWW Kannangara Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94777363752",
+    "website": "https://www.facebook.com/107851987231890",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#koffee-kulture",
+      "https://worldcafemap.com/en/sri-lanka/colombo/koffee-kulture"
+    ],
+    "icon": "images/koffee-kulture.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.913826,
+      "longitude": 79.864925,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/koffee-kulture"
+    }
+  },
+  {
+    "name": "Kopify Colombo",
+    "address1": "77 Dr CWW Kannangara Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94764361663",
+    "website": "https://www.instagram.com/kopify.colombo/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/kopify-colombo"
+    ],
+    "icon": "images/kopify-colombo.png",
+    "icon_source": "https://www.instagram.com/kopify.colombo/",
+    "location": {
+      "latitude": 6.911224,
+      "longitude": 79.864652,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/DC8qNCqYqzPBUbB76"
+    }
+  },
+  {
+    "name": "Kopikup",
+    "address1": "Area 07 by ODEL, Independence Square",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94772778712",
+    "website": "https://www.kopikupcoffee.com/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/kopikup"
+    ],
+    "icon": "images/kopikup.png",
+    "icon_source": "https://www.linkedin.com/posts/kopikup_our-first-kopikup-kiosk-is-officially-open-activity-7383878632819253248-4Pj8",
+    "location": {
+      "latitude": 6.90235,
+      "longitude": 79.869026,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/kopikup"
+    }
+  },
+  {
+    "name": "La Brasserie Colombo",
+    "address1": "26 R.G. Senanayake Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94760202278",
+    "website": "https://www.instagram.com/la.brasserie_sl/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/bakery/la-brasserie-colombo"
+    ],
+    "icon": "images/la-brasserie-colombo.png",
+    "icon_source": "https://www.instagram.com/la.brasserie_sl/",
+    "location": {
+      "latitude": 6.90939,
+      "longitude": 79.870284,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/PEJSyNEz5ZYBW85b6"
+    }
+  },
+  {
+    "name": "Latte Ceylon",
+    "address1": "101 Wijerama Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94702036370",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/latte-ceylon"
+    ],
+    "icon": "images/latte-ceylon.png",
+    "icon_source": "https://www.instagram.com/latteceylon/",
+    "location": {
+      "latitude": 6.909697,
+      "longitude": 79.871871,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/latte-ceylon"
+    }
+  },
+  {
+    "name": "Little Café",
+    "address1": "130 Madampitiya Road",
+    "address2": "Colombo 15",
+    "postcode": "01500",
+    "phone-number": null,
+    "website": null,
+    "sources": [
+      "https://www.ubereats.com/lk/store/little-cafe-colombo-15/fO5w9VopVCmlBTOrOXMprA"
+    ],
+    "icon": "images/little-cafe.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.963247,
+      "longitude": 79.870464,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=9881677154085842728"
+    }
+  },
+  {
+    "name": "Lobby Café at Radisson Blu Galadari",
+    "address1": "Radisson Blu Hotel, 64 Lotus Road",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": null,
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-galadari-colombo/dining/lobby-cafe",
+    "sources": [
+      "https://www.radissonhotels.com/en-us/hotels/radisson-blu-galadari-colombo/dining/lobby-cafe"
+    ],
+    "icon": "images/lobby-cafe-at-radisson-blu-galadari.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.93172,
+      "longitude": 79.843111,
+      "precision": "building",
+      "source": "https://www.google.com/maps?cid=4457057171078559869"
+    }
+  },
+  {
+    "name": "London House of Coffee",
+    "address1": "2 B R.G. Senanayake Mawatha (Gregory's Road)",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112693072",
+    "website": "https://www.londonhouseofcoffee.com",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#london-house-of-coffee",
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/london-house-of-coffee"
+    ],
+    "icon": "images/london-house-of-coffee.png",
+    "icon_source": "https://www.londonhouseofcoffee.com",
+    "location": {
+      "latitude": 6.909423,
+      "longitude": 79.866521,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/london-house-of-coffee"
+    }
+  },
+  {
+    "name": "Luna Mews",
+    "address1": "63/7 Ward Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94705371124",
+    "website": null,
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/restaurants/luna-mews"
+    ],
+    "icon": "images/luna-mews.png",
+    "icon_source": "https://www.instagram.com/luna.mews.wardplace/",
+    "location": {
+      "latitude": 6.916528,
+      "longitude": 79.871081,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=1687019000814101351"
+    }
+  },
+  {
+    "name": "LUX Cafe",
+    "address1": "10/A Baseline Place",
+    "address2": "Colombo 09",
+    "postcode": "00900",
+    "phone-number": "+94772936004",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/lux-cafe"
+    ],
+    "icon": "images/lux-cafe.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.926578,
+      "longitude": 79.880726,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/lux-cafe"
+    }
+  },
+  {
+    "name": "MA Cafe",
+    "address1": "61 Dudley Senanayake Mawatha",
+    "address2": "Colombo 08",
+    "postcode": "00800",
+    "phone-number": "+94707997737",
+    "website": "https://www.facebook.com/642205898970166",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#ma-cafe"
+    ],
+    "icon": "images/ma-cafe.png",
+    "icon_source": "https://www.facebook.com/642205898970166",
+    "location": {
+      "latitude": 6.911331,
+      "longitude": 79.878772,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#ma-cafe"
+    }
+  },
+  {
+    "name": "Macchiato",
+    "address1": "Liberty Plaza, 2nd Floor, 14 R. A. De Mel Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": null,
+    "website": "https://www.facebook.com/1012323315515102",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#macchiato"
+    ],
+    "icon": "images/macchiato.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.911633,
+      "longitude": 79.851258,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#macchiato"
+    }
+  },
+  {
+    "name": "Madras Coffee House - Sri Lanka",
+    "address1": "One Galle Face Mall, Lower Ground Floor Food Court",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94762962669",
+    "website": null,
+    "chain_name": "Madras Coffee House",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/madras-coffee-house-sri-lanka"
+    ],
+    "icon": "images/madras-coffee-house.png",
+    "icon_source": "https://www.madrascoffeehouse.com/",
+    "location": {
+      "latitude": 6.927211,
+      "longitude": 79.844679,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/madras-coffee-house-sri-lanka"
+    }
+  },
+  {
+    "name": "Milk & Honey Café",
+    "address1": "44 Horton Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112696256",
+    "website": "https://shopmilkstore.com",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#milk-and-honey-cafe",
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/milk-and-honey-cafe"
+    ],
+    "icon": "images/milk-honey-cafe.png",
+    "icon_source": "https://shopmilkstore.com",
+    "location": {
+      "latitude": 6.91139,
+      "longitude": 79.868516,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/milk-and-honey-cafe"
+    }
+  },
+  {
+    "name": "Monkey Bean",
+    "address1": "16 Sellamuttu Avenue",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94764130060",
+    "website": "https://www.facebook.com/monkeybeanlk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#monkeybean-cafe",
+      "https://worldcafemap.com/en/sri-lanka/colombo/monkey-bean"
+    ],
+    "icon": "images/monkey-bean.png",
+    "icon_source": "https://www.facebook.com/monkeybeanlk/",
+    "location": {
+      "latitude": 6.90836,
+      "longitude": 79.849175,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/monkey-bean"
+    }
+  },
+  {
+    "name": "My Friend Cafe",
+    "address1": "18 Bagatalle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": null,
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/my-friend-cafe"
+    ],
+    "icon": "images/my-friend-cafe.png",
+    "icon_source": "https://ceylonpages.lk/place/my-friend-cafe/",
+    "location": {
+      "latitude": 6.900589,
+      "longitude": 79.854801,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/my-friend-cafe"
+    }
+  },
+  {
+    "name": "Nandi Café at Maniumpathy",
+    "address1": "129 Kynsey Rd",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112696988",
+    "website": "https://maniumpathy.com/dining/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/nandi-cafe-at-maniumpathy"
+    ],
+    "icon": "images/nandi-cafe-at-maniumpathy.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.91281,
+      "longitude": 79.875577,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/nandi-cafe-at-maniumpathy"
+    }
+  },
+  {
+    "name": "Nestlé Café Goodness",
+    "address1": "30 Prof Stanley Wijesundera Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94779308347",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/nestle-lanka-s-flagship-kiosk-cafe-goodness"
+    ],
+    "icon": "images/nestle-cafe-goodness.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.902581,
+      "longitude": 79.863179,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/nestle-lanka-s-flagship-kiosk-cafe-goodness"
+    }
+  },
+  {
+    "name": "Nook Cafe (Vision Care)",
+    "address1": "06 Ward Pl",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": null,
+    "website": "https://nookcafe.lk/",
+    "chain_name": "Nook Cafe",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/nook-cafe-vision-care"
+    ],
+    "icon": "images/nook-cafe.png",
+    "icon_source": "https://nookcafe.lk/",
+    "location": {
+      "latitude": 6.917022,
+      "longitude": 79.865518,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/nook-cafe-vision-care"
+    }
+  },
+  {
+    "name": "Nook Cafe@505",
+    "address1": "505/2 Union Place",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94741193594",
+    "website": "https://nookcafe.lk/",
+    "chain_name": "Nook Cafe",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#nook-cafe",
+      "https://worldcafemap.com/en/sri-lanka/colombo/nook-cafe-505"
+    ],
+    "icon": "images/nook-cafe.png",
+    "icon_source": "https://nookcafe.lk/",
+    "location": {
+      "latitude": 6.917775,
+      "longitude": 79.863582,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/nook-cafe-505"
+    }
+  },
+  {
+    "name": "Oh My Cake!",
+    "address1": "56 Stratford Avenue",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94777255727",
+    "website": "https://www.instagram.com/ohmycakebyocb/",
+    "sources": [
+      "https://www.lydiatravels.com/2026/10/best-cafes-in-colombo.html",
+      "https://gandharastreet.com/store/oh-my-cake/"
+    ],
+    "icon": "images/oh-my-cake.png",
+    "icon_source": "https://www.instagram.com/ohmycakebyocb/",
+    "location": {
+      "latitude": 6.877061,
+      "longitude": 79.873174,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=5262902507146428767"
+    }
+  },
+  {
+    "name": "Old Fort Café",
+    "address1": "01/30, World Market Shopping Complex, 44/A/01 Olcott Mawatha",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94112445584",
+    "website": "https://oldfortcafe.lk/",
+    "sources": [
+      "https://oldfortcafe.lk/contact"
+    ],
+    "icon": "images/old-fort-cafe.png",
+    "icon_source": "https://oldfortcafe.lk/",
+    "location": {
+      "latitude": 6.934048,
+      "longitude": 79.848225,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=4819156042004403844"
+    }
+  },
+  {
+    "name": "Pages & Coffee",
+    "address1": "8 Stratford Avenue",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94774308502",
+    "website": "https://www.instagram.com/pagesandcoffeelounge/",
+    "sources": [
+      "https://gandharastreet.com/store/pages-coffee/"
+    ],
+    "icon": "images/pages-coffee.png",
+    "icon_source": "https://www.instagram.com/pagesandcoffeelounge/",
+    "location": {
+      "latitude": 6.878145,
+      "longitude": 79.872732,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=15730548421546955189"
+    }
+  },
+  {
+    "name": "Paradise Road Café",
+    "address1": "213 Srimath Anagarika Dharmapala Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": null,
+    "website": "https://www.paradiseroad.lk/",
+    "chain_name": "Paradise Road",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#paradise-road-cafe",
+      "https://www.paradiseroad.lk/img/cms/Promotional-PDF/September-at-Paradise-Road.pdf"
+    ],
+    "icon": "images/paradise-road.png",
+    "icon_source": "https://ceylonpages.lk/place/paradise-road/",
+    "location": {
+      "latitude": 6.916348,
+      "longitude": 79.862285,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#paradise-road-cafe"
+    }
+  },
+  {
+    "name": "Paradise Road The Gallery Café",
+    "address1": "2 Alfred House Road",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112582162",
+    "website": "https://www.paradiseroad.lk/",
+    "chain_name": "Paradise Road",
+    "sources": [
+      "https://www.paradiseroad.lk/img/cms/TAKE%20AWAY%20Menu%20-%20Paradise%20Road%20Gallery%20Cafe.pdf"
+    ],
+    "icon": "images/paradise-road.png",
+    "icon_source": "https://ceylonpages.lk/place/paradise-road/",
+    "location": {
+      "latitude": 6.898777,
+      "longitude": 79.854872,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=7454611016903095924"
+    }
+  },
+  {
+    "name": "Park'd by Coffee Patrol",
+    "address1": "261/1 R. A. de Mel Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94701438880",
+    "website": "https://coffeepatrol.lk/",
+    "chain_name": "Coffee Patrol",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/park-d-by-coffee-patrol"
+    ],
+    "icon": "images/coffee-patrol.png",
+    "icon_source": "https://www.coffeepatrol.lk/",
+    "location": {
+      "latitude": 6.909531,
+      "longitude": 79.852497,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/park-d-by-coffee-patrol"
+    }
+  },
+  {
+    "name": "Peppermint Cafe",
+    "address1": "76 Wijerama Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94756320420",
+    "website": "https://www.peppermintcafe.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#peppermint-cafe",
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/peppermint-cafe"
+    ],
+    "icon": "images/peppermint-cafe.png",
+    "icon_source": "https://ceylonpages.lk/place/peppermint-cafe-colombo/",
+    "location": {
+      "latitude": 6.91115,
+      "longitude": 79.870827,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/peppermint-cafe"
+    }
+  },
+  {
+    "name": "Punchi’s Café",
+    "address1": "18 Coniston Pl",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94777289777",
+    "website": "https://www.instagram.com/playwithpunchi",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/punchis-cafe"
+    ],
+    "icon": "images/punchis-cafe.png",
+    "icon_source": "https://www.instagram.com/playwithpunchi",
+    "location": {
+      "latitude": 6.899402,
+      "longitude": 79.868028,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/nxktnnib74Ny1gQt5"
+    }
+  },
+  {
+    "name": "QuQu Cafe",
+    "address1": "Ground Floor, One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94112574492",
+    "website": "https://www.ququcafe.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#ququ-cafe",
+      "https://worldcafemap.com/en/sri-lanka/colombo/ququ-cafe",
+      "https://pulse.lk/everythingelse/where-to-get-bubble-tea-in-colombo/"
+    ],
+    "icon": "images/ququ-cafe.png",
+    "icon_source": "https://www.instagram.com/ququcafe_srilanka/",
+    "location": {
+      "latitude": 6.927442,
+      "longitude": 79.844827,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/ququ-cafe"
+    }
+  },
+  {
+    "name": "Radicle Specialty Coffee",
+    "address1": "De Mel Building, Chatham Street",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94778838116",
+    "website": "https://www.instagram.com/radiclespecialtycoffee",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#radicle",
+      "https://worldcafemap.com/en/sri-lanka/colombo/radicle-specialty-coffee"
+    ],
+    "icon": "images/radicle-specialty-coffee.png",
+    "icon_source": "https://www.instagram.com/radiclespecialtycoffee",
+    "location": {
+      "latitude": 6.93454,
+      "longitude": 79.84429,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/radicle-specialty-coffee"
+    }
+  },
+  {
+    "name": "Rose OUD",
+    "address1": "51/2 Isipathana Mawatha",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94114421600",
+    "website": "https://roseoud.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#rose-oud"
+    ],
+    "icon": "images/rose-oud.png",
+    "icon_source": "https://roseoud.lk/",
+    "location": {
+      "latitude": 6.888288,
+      "longitude": 79.865967,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#rose-oud"
+    }
+  },
+  {
+    "name": "Seed Café",
+    "address1": "60 Horton Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94770173470",
+    "website": "https://www.instagram.com/seedcafesl/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#seed-cafe",
+      "https://restaurantguru.com/Seed-Cafe-Colombo"
+    ],
+    "icon": "images/seed-cafe.png",
+    "icon_source": "https://ceylonpages.lk/place/seed-cafe-colombo/",
+    "location": {
+      "latitude": 6.911081,
+      "longitude": 79.870508,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#seed-cafe"
+    }
+  },
+  {
+    "name": "Senter Cafe",
+    "address1": "64 Polhengoda Rd",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94726766766",
+    "website": "https://www.instagram.com/sentercafe/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/senter-cafe"
+    ],
+    "icon": "images/senter-cafe.png",
+    "icon_source": "https://www.instagram.com/sentercafe/",
+    "location": {
+      "latitude": 6.885124,
+      "longitude": 79.877488,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/AdR7gjJyFamV5RAa7"
+    }
+  },
+  {
+    "name": "Skrumptious",
+    "address1": "115 Jawatta Rd",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94777009995",
+    "website": "http://www.skrumptious.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#skrumptious"
+    ],
+    "icon": "images/skrumptious.png",
+    "icon_source": "https://www.skrumptious.lk/",
+    "location": {
+      "latitude": 6.893115,
+      "longitude": 79.867138,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#skrumptious"
+    }
+  },
+  {
+    "name": "Spark At Park",
+    "address1": "190 1/1 Park Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94114166913",
+    "website": "https://www.facebook.com/107123761249952",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#spark-at-park"
+    ],
+    "icon": "images/spark-at-park.png",
+    "icon_source": "https://www.facebook.com/107123761249952",
+    "location": {
+      "latitude": 6.887494,
+      "longitude": 79.872597,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#spark-at-park"
+    }
+  },
+  {
+    "name": "T Co by ADRA",
+    "address1": "51A Srimath Anagarika Dharmapala Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94779999079",
+    "website": "https://www.tcobyadra.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#t-co-by-adra"
+    ],
+    "icon": "images/t-co-by-adra.png",
+    "icon_source": "https://www.tcobyadra.lk/",
+    "location": {
+      "latitude": 6.912731,
+      "longitude": 79.852833,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#t-co-by-adra"
+    }
+  },
+  {
+    "name": "Table 11",
+    "address1": "45/28 Swarna Road",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94765829972",
+    "website": "https://www.instagram.com/table_11_cafe/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/table-11"
+    ],
+    "icon": "images/table-11.png",
+    "icon_source": "https://www.instagram.com/table_11_cafe/",
+    "location": {
+      "latitude": 6.883454,
+      "longitude": 79.870081,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/txtDbiGgS1uGNVwn6"
+    }
+  },
+  {
+    "name": "Tayo Bear",
+    "address1": "71/2 R. G. Senanayake Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94771992907",
+    "website": "https://tayobear.com/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/tayo-bear"
+    ],
+    "icon": "images/tayo-bear.png",
+    "icon_source": "https://tayobear.com/",
+    "location": {
+      "latitude": 6.910233,
+      "longitude": 79.874951,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/tayo-bear"
+    }
+  },
+  {
+    "name": "Tea Avenue – 606 The Address",
+    "address1": "606 Galle Road",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94761269426",
+    "website": "https://www.tea-avenue.com/",
+    "chain_name": "Tea Avenue",
+    "sources": [
+      "https://www.tea-avenue.com/history-of-tea-avenue/"
+    ],
+    "icon": "images/tea-avenue.png",
+    "icon_source": "https://ceylonpages.lk/place/tea-avenue-kotte/",
+    "location": {
+      "latitude": 6.899457,
+      "longitude": 79.853363,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=6666978587023775812"
+    }
+  },
+  {
+    "name": "Tea Avenue – BYD",
+    "address1": "Altair Avenue",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94740164802",
+    "website": "https://www.tea-avenue.com/",
+    "chain_name": "Tea Avenue",
+    "sources": [
+      "https://www.tea-avenue.com/history-of-tea-avenue/"
+    ],
+    "icon": "images/tea-avenue.png",
+    "icon_source": "https://ceylonpages.lk/place/tea-avenue-kotte/",
+    "location": {
+      "latitude": 6.918833,
+      "longitude": 79.854273,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=7735466722703012401"
+    }
+  },
+  {
+    "name": "Tea Avenue – Daily Brew, TRI-ZEN",
+    "address1": "294/2 Union Place",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94772317134",
+    "website": "https://www.tea-avenue.com/",
+    "chain_name": "Tea Avenue",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/tea-avenue-daily-brew-tri-zen-apartments",
+      "https://www.tea-avenue.com/history-of-tea-avenue/"
+    ],
+    "icon": "images/tea-avenue.png",
+    "icon_source": "https://ceylonpages.lk/place/tea-avenue-kotte/",
+    "location": {
+      "latitude": 6.919824,
+      "longitude": 79.858542,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/tea-avenue-daily-brew-tri-zen-apartments"
+    }
+  },
+  {
+    "name": "Tea Avenue – Daily Brew, Union Place",
+    "address1": "304 Union Place",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94764745722",
+    "website": "https://www.tea-avenue.com/",
+    "chain_name": "Tea Avenue",
+    "sources": [
+      "https://www.tea-avenue.com/history-of-tea-avenue/"
+    ],
+    "icon": "images/tea-avenue.png",
+    "icon_source": "https://ceylonpages.lk/place/tea-avenue-kotte/",
+    "location": {
+      "latitude": 6.91979,
+      "longitude": 79.858711,
+      "precision": "shop",
+      "source": "https://coool.cafe/cafe/tea-avenue-union-place-colombo"
+    }
+  },
+  {
+    "name": "Tea Avenue – Jawatta",
+    "address1": "8 Jawatta Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94773367879",
+    "website": "https://www.tea-avenue.com/",
+    "chain_name": "Tea Avenue",
+    "sources": [
+      "https://www.tea-avenue.com/history-of-tea-avenue/"
+    ],
+    "icon": "images/tea-avenue.png",
+    "icon_source": "https://ceylonpages.lk/place/tea-avenue-kotte/",
+    "location": {
+      "latitude": 6.899469,
+      "longitude": 79.866473,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=15874659866096496635"
+    }
+  },
+  {
+    "name": "Tezlaa Café",
+    "address1": "97 Hyde Park Corner",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94744124503",
+    "website": "https://www.instagram.com/tezlaa.srilanka/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/tezlaa-cafe"
+    ],
+    "icon": "images/tezlaa-cafe.png",
+    "icon_source": "https://www.instagram.com/tezlaa.srilanka/",
+    "location": {
+      "latitude": 6.916242,
+      "longitude": 79.859694,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/ETxNrr896ds2Guyk8"
+    }
+  },
+  {
+    "name": "The Beans Coffee Roastery",
+    "address1": "24 Old Moor St",
+    "address2": "Colombo 12",
+    "postcode": "01200",
+    "phone-number": "+94777766565",
+    "website": "https://thebeans.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-beans-coffee-roastery",
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-beans-coffee-roastery"
+    ],
+    "icon": "images/the-beans-coffee-roastery.png",
+    "icon_source": "https://thebeans.lk/",
+    "location": {
+      "latitude": 6.938779,
+      "longitude": 79.857151,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-beans-coffee-roastery"
+    }
+  },
+  {
+    "name": "The Brick Lane Coffeehouse",
+    "address1": "338 T. B. Jayah Mawatha",
+    "address2": "Colombo 10",
+    "postcode": "01000",
+    "phone-number": "+94771894887",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-brick-lane-coffeehouse"
+    ],
+    "icon": "images/the-brick-lane-coffeehouse.png",
+    "icon_source": "https://ceylonpages.lk/place/the-brick-lane-coffeehouse/",
+    "location": {
+      "latitude": 6.921803,
+      "longitude": 79.861328,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-brick-lane-coffeehouse"
+    }
+  },
+  {
+    "name": "The Brown Bean – Dharmapala Mawatha",
+    "address1": "104 Srimath Anagarika Dharmapala Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94778502267",
+    "website": "http://fb.com/thebrownbean",
+    "chain_name": "The Brown Bean",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-brown-bean",
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-brown-bean"
+    ],
+    "icon": "images/the-brown-bean.png",
+    "icon_source": "https://ceylonpages.lk/place/the-brown-bean-coffee-shop-at-wso2/",
+    "location": {
+      "latitude": 6.913266,
+      "longitude": 79.857803,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-brown-bean"
+    }
+  },
+  {
+    "name": "The Brown Bean – Sir Marcus Fernando Mawatha",
+    "address1": "52 Sir Marcus Fernando Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94716221626",
+    "website": "http://www.fb.com/thebrownbeancoffee",
+    "chain_name": "The Brown Bean",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-brown-bean-52-sir-marcus-fernando-mawatha",
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-brown-bean-609001"
+    ],
+    "icon": "images/the-brown-bean.png",
+    "icon_source": "https://ceylonpages.lk/place/the-brown-bean-coffee-shop-at-wso2/",
+    "location": {
+      "latitude": 6.909384,
+      "longitude": 79.860142,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-brown-bean-609001"
+    }
+  },
+  {
+    "name": "The Cauldron",
+    "address1": "68 Stratford Avenue",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": "+94702417433",
+    "website": "http://www.thecauldron.lk/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-cauldron",
+      "https://worldcafemap.com/en/sri-lanka/pita-kotte/the-cauldron"
+    ],
+    "icon": "images/the-cauldron.png",
+    "icon_source": "https://ceylonpages.lk/place/the-cauldron-colombo/",
+    "location": {
+      "latitude": 6.876665,
+      "longitude": 79.873468,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/pita-kotte/the-cauldron"
+    }
+  },
+  {
+    "name": "The Coconut Hut",
+    "address1": "6 10th Ln",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112505253",
+    "website": "https://www.instagram.com/thecoconuthut_sl/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/the-coconut-hut"
+    ],
+    "icon": "images/the-coconut-hut.png",
+    "icon_source": "https://www.instagram.com/thecoconuthut_sl/",
+    "location": {
+      "latitude": 6.899086,
+      "longitude": 79.851938,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/ywDHrMmstaQi1kVw6"
+    }
+  },
+  {
+    "name": "The Coffee Bean & Tea Leaf – Landmark",
+    "address1": "Landmark Building, 385 Galle Road",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": null,
+    "website": "https://www.coffeebean.com/",
+    "chain_name": "The Coffee Bean & Tea Leaf",
+    "sources": [
+      "https://coool.cafe/city/colombo"
+    ],
+    "icon": "images/the-coffee-bean-tea-leaf.png",
+    "icon_source": "https://ceylonpages.lk/place/the-coffee-bean-tea-leaf-liberty-plaza/",
+    "location": {
+      "latitude": 6.903672,
+      "longitude": 79.852456,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=5092107383401055431"
+    }
+  },
+  {
+    "name": "The Coffee Bean & Tea Leaf – Liberty Plaza",
+    "address1": "1st Floor, Liberty Plaza, R. A. de Mel Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94773887666",
+    "website": "https://www.coffeebean.com/",
+    "chain_name": "The Coffee Bean & Tea Leaf",
+    "sources": [
+      "https://ceylonpages.lk/place/the-coffee-bean-tea-leaf-liberty-plaza/"
+    ],
+    "icon": "images/the-coffee-bean-tea-leaf.png",
+    "icon_source": "https://ceylonpages.lk/place/the-coffee-bean-tea-leaf-liberty-plaza/",
+    "location": {
+      "latitude": 6.911367,
+      "longitude": 79.851261,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=8807032355664471840"
+    }
+  },
+  {
+    "name": "The Coffee Bean & Tea Leaf – Maitland Crescent",
+    "address1": "4 Maitland Crescent",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94773928888",
+    "website": "https://www.coffeebean.com/",
+    "chain_name": "The Coffee Bean & Tea Leaf",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/the-coffee-bean-and-tea-leaf",
+      "https://coool.cafe/city/colombo",
+      "https://lk.linkedin.com/company/the-coffee-bean-tea-leaf-sri-lanka-bangladesh"
+    ],
+    "icon": "images/the-coffee-bean-tea-leaf.png",
+    "icon_source": "https://ceylonpages.lk/place/the-coffee-bean-tea-leaf-liberty-plaza/",
+    "location": {
+      "latitude": 6.91146,
+      "longitude": 79.86656,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=7910984548069552453"
+    }
+  },
+  {
+    "name": "The Coffee Craft",
+    "address1": "55 St Anthony’s Mawatha",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94762228888",
+    "website": null,
+    "sources": [
+      "https://www.top-rated.online/cities/Colombo/place/p/10722506/The%2BCoffee%2BCraft"
+    ],
+    "icon": "images/the-coffee-craft.png",
+    "icon_source": "https://ceylonpages.lk/place/the-coffee-craft/",
+    "location": {
+      "latitude": 6.90749,
+      "longitude": 79.852574,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=8324861460707709327"
+    }
+  },
+  {
+    "name": "The Coffee Manor - Colombo 07",
+    "address1": "83 R.G. Senanayake Mawatha",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112082190",
+    "website": "http://www.thecoffeemanor.com/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-coffee-manor",
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/the-coffee-manor-colombo-07"
+    ],
+    "icon": "images/the-coffee-manor-colombo-07.png",
+    "icon_source": "https://ceylonpages.lk/place/the-coffee-manor/",
+    "location": {
+      "latitude": 6.909402,
+      "longitude": 79.876104,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/the-coffee-manor-colombo-07"
+    }
+  },
+  {
+    "name": "The Commons Coffeehouse",
+    "address1": "62 Kynsey Road",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94112694435",
+    "website": "http://thecommonscolombo.com/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-commons-coffeehouse",
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-commons-coffeehouse",
+      "https://www.harposonline.com/contact.php"
+    ],
+    "icon": "images/the-commons-coffeehouse.png",
+    "icon_source": "https://thecommonscolombo.com/",
+    "location": {
+      "latitude": 6.916511,
+      "longitude": 79.873011,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=3160729416522775197"
+    }
+  },
+  {
+    "name": "The Cricket Club Cafe",
+    "address1": "Flower Terrace",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94112574394",
+    "website": "http://thecricketclubcafeceylon.com",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-cricket-club-cafe",
+      "https://coool.cafe/city/colombo"
+    ],
+    "icon": "images/the-cricket-club-cafe.png",
+    "icon_source": "https://thecricketclubcafeceylon.com",
+    "location": {
+      "latitude": 6.911008,
+      "longitude": 79.856388,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-cricket-club-cafe"
+    }
+  },
+  {
+    "name": "The English Cake Company",
+    "address1": "18/15 Chitra Lane",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94772974726",
+    "website": "https://www.tecclk.com",
+    "chain_name": "The English Cake Company",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/the-english-cake-company"
+    ],
+    "icon": "images/the-english-cake-company.png",
+    "icon_source": "https://www.tecclk.com",
+    "location": {
+      "latitude": 6.891517,
+      "longitude": 79.870874,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/mjPLTytpSSr5JRGE9"
+    }
+  },
+  {
+    "name": "The English Cake Company – Havelock City Mall",
+    "address1": "Havelock City Mall, 324-10 Havelock Road",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": null,
+    "website": "https://www.tecclk.com/",
+    "chain_name": "The English Cake Company",
+    "sources": [
+      "https://www.tecclk.com/franchise",
+      "https://havelockcitymall.lk/contact-us/"
+    ],
+    "icon": "images/the-english-cake-company.png",
+    "icon_source": "https://www.tecclk.com",
+    "location": {
+      "latitude": 6.882445,
+      "longitude": 79.867593,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=2348867672752049114"
+    }
+  },
+  {
+    "name": "The English Cake Company – One Galle Face",
+    "address1": "One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": null,
+    "website": "https://www.tecclk.com/",
+    "chain_name": "The English Cake Company",
+    "sources": [
+      "https://www.tecclk.com/franchise"
+    ],
+    "icon": "images/the-english-cake-company.png",
+    "icon_source": "https://www.tecclk.com",
+    "location": {
+      "latitude": 6.926933,
+      "longitude": 79.844755,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=14986109987435154885"
+    }
+  },
+  {
+    "name": "The Fort Café by Tasty Caterers",
+    "address1": "Australia Building, No: 54 York St",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94117613821",
+    "website": "https://www.tastycaterers.lk/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-fort-cafe-by-tasty-caterers"
+    ],
+    "icon": "images/the-fort-cafe-by-tasty-caterers.png",
+    "icon_source": "https://www.tastycaterers.lk/",
+    "location": {
+      "latitude": 6.934915,
+      "longitude": 79.844572,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-fort-cafe-by-tasty-caterers"
+    }
+  },
+  {
+    "name": "The Kava Coffee",
+    "address1": "Hedges Ct",
+    "address2": "Colombo 10",
+    "postcode": "01000",
+    "phone-number": "+94763846871",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-kava-coffee"
+    ],
+    "icon": "images/the-kava-coffee.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.921841,
+      "longitude": 79.864574,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-kava-coffee"
+    }
+  },
+  {
+    "name": "The Layover – Havelock City Mall",
+    "address1": "Havelock City Mall, 324-10 Havelock Road",
+    "address2": "Colombo 06",
+    "postcode": "00600",
+    "phone-number": null,
+    "website": "https://thelayoverlk.com/",
+    "chain_name": "The Layover",
+    "sources": [
+      "https://thelayoverlk.com/contact-us/",
+      "https://havelockcitymall.lk/contact-us/"
+    ],
+    "icon": "images/the-layover.png",
+    "icon_source": "https://thelayoverlk.com/",
+    "location": {
+      "latitude": 6.88265,
+      "longitude": 79.867715,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=7953235527939638255"
+    }
+  },
+  {
+    "name": "The Layover – Marine Drive",
+    "address1": "Marine Drive, Kollupitiya",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": null,
+    "website": "https://thelayoverlk.com/",
+    "chain_name": "The Layover",
+    "sources": [
+      "https://thelayoverlk.com/contact-us/"
+    ],
+    "icon": "images/the-layover.png",
+    "icon_source": "https://thelayoverlk.com/",
+    "location": {
+      "latitude": 6.902141,
+      "longitude": 79.85091,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=4270798539182487341"
+    }
+  },
+  {
+    "name": "The Layover – One Galle Face",
+    "address1": "One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": null,
+    "website": "https://thelayoverlk.com/",
+    "chain_name": "The Layover",
+    "sources": [
+      "https://thelayoverlk.com/contact-us/"
+    ],
+    "icon": "images/the-layover.png",
+    "icon_source": "https://thelayoverlk.com/",
+    "location": {
+      "latitude": 6.927059,
+      "longitude": 79.845109,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=12170372190796326704"
+    }
+  },
+  {
+    "name": "The Layover – PVR Cinemas",
+    "address1": "PVR Cinemas, One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": null,
+    "website": "https://thelayoverlk.com/",
+    "chain_name": "The Layover",
+    "sources": [
+      "https://thelayoverlk.com/contact-us/"
+    ],
+    "icon": "images/the-layover.png",
+    "icon_source": "https://thelayoverlk.com/",
+    "location": {
+      "latitude": 6.9275,
+      "longitude": 79.844917,
+      "precision": "building",
+      "source": "https://www.google.com/maps?cid=17760531515433898148"
+    }
+  },
+  {
+    "name": "The Layover – Uptown",
+    "address1": "Uptown, Bambalapitiya",
+    "address2": "Colombo 04",
+    "postcode": "00400",
+    "phone-number": null,
+    "website": "https://thelayoverlk.com/",
+    "chain_name": "The Layover",
+    "sources": [
+      "https://thelayoverlk.com/contact-us/"
+    ],
+    "icon": "images/the-layover.png",
+    "icon_source": "https://thelayoverlk.com/",
+    "location": {
+      "latitude": 6.89465,
+      "longitude": 79.854904,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=5590069103194110777"
+    }
+  },
+  {
+    "name": "The Nook Cakery & Cafe",
+    "address1": "49/1 Rosmead Place",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94776639360",
+    "website": "https://www.instagram.com/thenook.cakery",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/the-nook-cakery-and-cafe"
+    ],
+    "icon": "images/the-nook-cakery-cafe.png",
+    "icon_source": "https://www.instagram.com/thenook.cakery",
+    "location": {
+      "latitude": 6.915128,
+      "longitude": 79.868124,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/the-nook-cakery-and-cafe"
+    }
+  },
+  {
+    "name": "The Nosh",
+    "address1": "World Trade Center East Tower, Bank of Ceylon Mawatha",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94761700700",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-nosh"
+    ],
+    "icon": "images/the-nosh.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.932653,
+      "longitude": 79.844161,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-nosh"
+    }
+  },
+  {
+    "name": "The Potio Bakery & Cafe",
+    "address1": "NDB - EDB Tower, 42 Nawam Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94777531353",
+    "website": "https://www.facebook.com/587600334425803",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-potio-bakery-and-cafe",
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-potio-bakery-and-cafe"
+    ],
+    "icon": "images/the-potio-bakery-cafe.png",
+    "icon_source": "https://www.facebook.com/587600334425803",
+    "location": {
+      "latitude": 6.918528,
+      "longitude": 79.850696,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-potio-bakery-and-cafe"
+    }
+  },
+  {
+    "name": "The ’Stache",
+    "address1": "20 De Fonseka Road",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": "+94773637117",
+    "website": "https://www.instagram.com/the.stache_brunch/",
+    "sources": [
+      "https://www.lydiatravels.com/2026/10/best-cafes-in-colombo.html"
+    ],
+    "icon": "images/the-stache.png",
+    "icon_source": "https://www.instagram.com/the.stache_brunch/",
+    "location": {
+      "latitude": 6.890244,
+      "longitude": 79.861555,
+      "precision": "shop",
+      "source": "https://www.google.com/maps?cid=12619501588004780118"
+    }
+  },
+  {
+    "name": "The t-Lounge by Dilmah",
+    "address1": "62/2 Chatham Street",
+    "address2": "Colombo 01",
+    "postcode": "00100",
+    "phone-number": "+94112447168",
+    "website": "http://dilmaht-lounge.com/",
+    "chain_name": "t-Lounge by Dilmah",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/the-t-lounge-by-dilmah"
+    ],
+    "icon": "images/t-lounge-by-dilmah.png",
+    "icon_source": "https://dilmaht-lounge.com/",
+    "location": {
+      "latitude": 6.934462,
+      "longitude": 79.843636,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/the-t-lounge-by-dilmah"
+    }
+  },
+  {
+    "name": "The Vanilla Affair",
+    "address1": "342 Galle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94706067000",
+    "website": "https://www.facebook.com/439091485958348",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-vanilla-affair"
+    ],
+    "icon": "images/the-vanilla-affair.png",
+    "icon_source": "https://www.facebook.com/439091485958348",
+    "location": {
+      "latitude": 6.908142,
+      "longitude": 79.850495,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#the-vanilla-affair"
+    }
+  },
+  {
+    "name": "The VOC Café",
+    "address1": "114 Reid Avenue",
+    "address2": "Colombo 07",
+    "postcode": "00700",
+    "phone-number": "+94115331661",
+    "website": "http://thedutchburgherunion.org/voc-cafe/",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#the-voc-cafe"
+    ],
+    "icon": "images/the-voc-cafe.png",
+    "icon_source": "https://thedutchburgherunion.org/voc-cafe/",
+    "location": {
+      "latitude": 6.905661,
+      "longitude": 79.863103,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#the-voc-cafe"
+    }
+  },
+  {
+    "name": "Tito's Cafe",
+    "address1": "137 Sir James Pieris Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94117734477",
+    "website": "https://www.marriott.com/en-us/hotels/cmbcy-courtyard-colombo/dining/",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/tito-s-cafe"
+    ],
+    "icon": "images/tito-s-cafe.png",
+    "icon_source": "https://ceylonpages.lk/place/titos-cafe/",
+    "location": {
+      "latitude": 6.917499,
+      "longitude": 79.855629,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/tito-s-cafe"
+    }
+  },
+  {
+    "name": "Verandah Garden Café",
+    "address1": "33rd lane, off Bagatalle Rd",
+    "address2": "Colombo 03",
+    "postcode": "00300",
+    "phone-number": "+94774265215",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/verandah-garden-cafe"
+    ],
+    "icon": "images/verandah-garden-cafe.png",
+    "icon_source": "https://tradisholdings.com/our-businesses/",
+    "location": {
+      "latitude": 6.902131,
+      "longitude": 79.857667,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/verandah-garden-cafe"
+    }
+  },
+  {
+    "name": "Wide Eyes Coffee",
+    "address1": "3rd Floor, Colombo City Centre, 137 Sir James Pieris Mawatha",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94776466935",
+    "website": "https://www.foodstudio.lk/brands/wide-eyes",
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/colombo/wide-eyes-coffee-ccc",
+      "https://www.foodstudio.lk/brands/wide-eyes"
+    ],
+    "icon": "images/wide-eyes-coffee.png",
+    "icon_source": "https://www.foodstudio.lk/brands/wide-eyes",
+    "location": {
+      "latitude": 6.917975,
+      "longitude": 79.855157,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/colombo/wide-eyes-coffee-ccc"
+    }
+  },
+  {
+    "name": "Wildoré",
+    "address1": "65 Jawatta Rd",
+    "address2": "Colombo 05",
+    "postcode": "00500",
+    "phone-number": null,
+    "website": "https://www.instagram.com/wildore.cafe/",
+    "sources": [
+      "https://ceylonxo.lk/dining/colombo/cafe/wildore"
+    ],
+    "icon": "images/wildore.png",
+    "icon_source": "https://www.instagram.com/wildore.cafe/",
+    "location": {
+      "latitude": 6.895786,
+      "longitude": 79.866956,
+      "precision": "shop",
+      "source": "https://maps.app.goo.gl/1QoFE9ut22hZHxGy8"
+    }
+  },
+  {
+    "name": "Yah Empyrean",
+    "address1": "Level 04, Unit 16/17, One Galle Face Mall, 1A Centre Road",
+    "address2": "Colombo 02",
+    "postcode": "00200",
+    "phone-number": "+94775885888",
+    "website": "https://www.facebook.com/112961901893787",
+    "sources": [
+      "https://www.cafeography.com/sri-lanka/colombo#yah-empyrean"
+    ],
+    "icon": "images/yah-empyrean.png",
+    "icon_source": "https://www.facebook.com/112961901893787",
+    "location": {
+      "latitude": 6.927298,
+      "longitude": 79.844627,
+      "precision": "shop",
+      "source": "https://www.cafeography.com/sri-lanka/colombo#yah-empyrean"
+    }
+  },
+  {
+    "name": "Zara Cafe Station – Dematagoda",
+    "address1": "B3/1/3 Siridhamma Mawatha",
+    "address2": "Colombo 10",
+    "postcode": "01000",
+    "phone-number": "+94757993366",
+    "website": null,
+    "sources": [
+      "https://worldcafemap.com/en/sri-lanka/kolonnawa/zara-cafe-station-dematagoda"
+    ],
+    "icon": "images/zara-cafe-station-dematagoda.png",
+    "icon_source": null,
+    "location": {
+      "latitude": 6.928065,
+      "longitude": 79.874372,
+      "precision": "shop",
+      "source": "https://worldcafemap.com/en/sri-lanka/kolonnawa/zara-cafe-station-dematagoda"
+    }
+  }
+]

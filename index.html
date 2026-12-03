@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#193e37">
+  <title>Colombo Coffee Map</title>
+  <link rel="stylesheet" href="map/leaflet/leaflet.css">
+  <link rel="stylesheet" href="map/map.css">
+</head>
+<body>
+  <main>
+    <aside aria-label="Café directory">
+      <header>
+        <div class="place">Colombo Municipal Council <span>·</span> Sri Lanka</div>
+        <h1>Colombo <em>Coffee Map</em></h1>
+        <label for="search">Find a café</label>
+        <input type="search" id="search" placeholder="Name, street or postcode" autocomplete="off">
+      </header>
+      <div class="directory-title"><span>Café directory</span><output id="count" aria-live="polite"></output></div>
+      <div id="directory"></div>
+    </aside>
+    <section id="map" aria-label="Interactive map of Colombo cafés"></section>
+  </main>
+  <script src="map/leaflet/leaflet.js"></script>
+  <script src="map/colombo.js"></script>
+  <script type="module" src="map/map.js"></script>
+</body>
+</html>
